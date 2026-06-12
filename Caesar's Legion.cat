@@ -1,0 +1,1296 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue library="false" id="393b-2d05-5561-1871" name="Caesar&apos;s Legion" gameSystemId="sys-2c79-1aec-afe9-9dc7" gameSystemRevision="3" revision="4" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <sharedSelectionEntries>
+    <selectionEntry type="unit" import="true" name="Legion Centurion" hidden="false" id="85cc-454c-ea26-eb1f">
+      <profiles>
+        <profile name="Legion Centurion" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="3ef9-efd9-f155-799b">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">8</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">8</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">8</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">6</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">6</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">6</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">3</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="points" value="40"/>
+      </costs>
+      <selectionEntries>
+        <selectionEntry type="upgrade" import="true" name="Centurion Armor" hidden="false" id="7666-37fe-ca89-3d08">
+          <profiles>
+            <profile name="Centurion Armor" typeId="0245-4aca-35ee-d167" typeName="Armor" hidden="false" id="c301-4c30-6f77-32df">
+              <characteristics>
+                <characteristic name="Armor Resistance" typeId="fc78-9fd5-7c3b-beac">Ballistic(3), Energy(1), Melee(2)</characteristic>
+                <characteristic name="Armor Save" typeId="9c10-ac21-1cf0-920d">6+</characteristic>
+                <characteristic name="Armor Threshold" typeId="7c73-4716-cc08-1667">3</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="dcfc-6a2c-1574-992c-min"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="dcfc-6a2c-1574-992c-max"/>
+          </constraints>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Legion Centurion Ranged Weapons" id="ae51-6fef-e88b-4ba9" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Hunting Rifle" hidden="false" id="c84c-500c-f492-0ca6" type="selectionEntry" targetId="91e4-900f-581d-fc72" sortIndex="5"/>
+            <entryLink import="true" name="Marksman Carbine" hidden="false" id="0559-4387-ea55-2b80" type="selectionEntry" targetId="6ce8-f9c1-7719-799d" sortIndex="9"/>
+            <entryLink import="true" name="Caravan Shotgun" hidden="false" id="c562-a344-e8c4-8411" type="selectionEntry" targetId="be66-eaff-1c55-47a3" sortIndex="2"/>
+            <entryLink import="true" name="Lever-Action Shotgun" hidden="false" id="f672-511b-5528-0f29" type="selectionEntry" targetId="efd5-a528-5562-9f54" sortIndex="3"/>
+            <entryLink import="true" name="9mm Submachine Gun" hidden="false" id="a6ee-399a-ffe6-2594" type="selectionEntry" targetId="52d6-3f6c-df6c-7285" sortIndex="4"/>
+            <entryLink import="true" name="10mm Submachine Gun" hidden="false" id="730f-5386-fd06-552f" type="selectionEntry" targetId="d553-14ec-1fc6-87d6" sortIndex="6"/>
+            <entryLink import="true" name="12.7 Submachine Gun" hidden="false" id="bc4f-a2f8-55d6-fbf1" type="selectionEntry" targetId="c3a1-9dc9-9109-e985" sortIndex="8"/>
+            <entryLink import="true" name="44 Magnum Revolver" hidden="false" id="cb9e-f5e0-fcf3-d9ab" type="selectionEntry" targetId="21dd-eeaa-817d-9cc4" sortIndex="1"/>
+            <entryLink import="true" name="Lever-Action Trail Carbine" hidden="false" id="89c6-1803-9a07-9a92" type="selectionEntry" targetId="ef0c-1030-7cf7-6fe1" sortIndex="7"/>
+            <entryLink import="true" name="Hunting Shotgun" hidden="false" id="711f-19f1-f6a3-b0de" type="selectionEntry" targetId="5a16-b3c1-9c99-a09a"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e5aa-b43e-8a7e-cda2"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Legion Centurion Melee Weapons" id="0474-7375-5566-d22d" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Machete Gladius" hidden="false" id="2182-3012-466e-5582" type="selectionEntry" targetId="4f29-fa22-bd90-a659" sortIndex="2">
+              <costs>
+                <cost name="Pts" typeId="points" value="2"/>
+              </costs>
+            </entryLink>
+            <entryLink import="true" name="Machete" hidden="false" id="073c-c2a3-1c16-8f25" type="selectionEntry" targetId="3023-f14b-4935-417f" sortIndex="1">
+              <costs>
+                <cost name="Pts" typeId="points" value="1"/>
+              </costs>
+            </entryLink>
+            <entryLink import="true" name="Throwing Spear" hidden="false" id="f519-4ef9-2c8a-125d" type="selectionEntry" targetId="a964-7680-f9c4-3782" sortIndex="3">
+              <costs>
+                <cost name="Pts" typeId="points" value="3"/>
+              </costs>
+            </entryLink>
+            <entryLink import="true" name="Chainsaw" hidden="false" id="6d95-8f45-d934-3254" type="selectionEntry" targetId="c4d9-7bfb-3787-67b0" sortIndex="4"/>
+            <entryLink import="true" name="Thermic Lance" hidden="false" id="5d4c-7bbc-6a96-efdd" type="selectionEntry" targetId="0921-2298-bedc-130b" sortIndex="5"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="20ee-76ec-3599-1176"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Legion Centurion Items" id="a195-1b28-a02d-043b" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Dynamite" hidden="false" id="b814-b76a-3c11-4ec2" type="selectionEntry" targetId="7243-47eb-2823-470a" sortIndex="3"/>
+            <entryLink import="true" name="Frag Grenade" hidden="false" id="cf69-e00d-fc03-b6a7" type="selectionEntry" targetId="0585-76e8-7514-5bc9" sortIndex="5"/>
+            <entryLink import="true" name="Plasma Grenade" hidden="false" id="20d5-9331-870b-0b04" type="selectionEntry" targetId="6800-eb8d-ea50-be04" sortIndex="6"/>
+            <entryLink import="true" name="Pulse Grenade" hidden="false" id="8627-e716-3154-3462" type="selectionEntry" targetId="5ec7-fd82-74bb-256a" sortIndex="1"/>
+            <entryLink import="true" name="Healing Powder" hidden="false" id="9575-e781-a705-1bfb" type="selectionEntry" targetId="de31-2ed8-c164-75f7" sortIndex="4"/>
+            <entryLink import="true" name="Anti-Venom" hidden="false" id="1c15-90e9-789b-62e4" type="selectionEntry" targetId="34db-5a06-f10e-131a" sortIndex="2"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="4" field="selections" scope="parent" shared="true" id="ca8b-71c8-2e84-1e18"/>
+          </constraints>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink import="true" name="Legion Champion perks" hidden="false" id="289a-bd88-bf4e-8d69" type="selectionEntryGroup" targetId="49db-fd8f-fcc2-b89f">
+          <constraints>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="e315-4e98-6399-2ba1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Recruit Legionary" hidden="false" id="e454-75a4-b691-8902">
+      <profiles>
+        <profile name="Recruit Legionary" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="ad95-ebca-4135-7f27">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">5</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">5</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">6</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">4</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">5</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Legion Grunt Perks" hidden="false" id="0e37-b130-021c-f9fb" type="selectionEntryGroup" targetId="ef5b-4d1c-1ba7-9bf0">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fdbb-50e7-2900-6c54"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Legion Recruit Armor" hidden="false" id="c713-d24c-2f4e-33a1" type="selectionEntry" targetId="5bfa-f6e9-3a45-6e5e"/>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Legion Recruit Items" id="7167-7909-eb31-decb" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Healing Powder" hidden="false" id="458a-5912-a218-6e2c" type="selectionEntry" targetId="de31-2ed8-c164-75f7"/>
+            <entryLink import="true" name="Anti-Venom" hidden="false" id="4409-0c91-799b-4aad" type="selectionEntry" targetId="34db-5a06-f10e-131a"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="baa8-49de-20de-82e6"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Legion Recruit Melee Weapons" id="8ca1-900d-7e92-f6d5" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Machete" hidden="false" id="9cfe-48fe-9e42-dafa" type="selectionEntry" targetId="3023-f14b-4935-417f" defaultAmount="" sortIndex="1">
+              <costs>
+                <cost name="Pts" typeId="points" value="2"/>
+              </costs>
+            </entryLink>
+            <entryLink import="true" name="Throwing Spear" hidden="false" id="09fc-2959-17bc-d73c" type="selectionEntry" targetId="a964-7680-f9c4-3782" defaultAmount="" sortIndex="2">
+              <costs>
+                <cost name="Pts" typeId="points" value="5"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b87e-e99d-ebae-e83b"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Legion Recruit Ranged Weapons" id="5af5-ed9c-06c3-4205" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Cowboy Repeater" hidden="false" id="d6c7-8eb0-54c7-7034" type="selectionEntry" targetId="88a4-18d6-a5bc-8105" sortIndex="7"/>
+            <entryLink import="true" name="9mm Pistol" hidden="false" id="a9bc-c6a2-c11d-09bf" type="selectionEntry" targetId="2228-ff8e-bb2f-ed44" defaultAmount="" sortIndex="2">
+              <costs>
+                <cost name="Pts" typeId="points" value="4"/>
+              </costs>
+            </entryLink>
+            <entryLink import="true" name="10mm Pistol" hidden="false" id="0d90-cd7e-b9fe-3e52" type="selectionEntry" targetId="a086-c584-6f9c-d7e8" sortIndex="3">
+              <costs>
+                <cost name="Pts" typeId="points" value="5"/>
+              </costs>
+            </entryLink>
+            <entryLink import="true" name="357 Magnum Revolver" hidden="false" id="c7bd-eed0-174c-19a0" type="selectionEntry" targetId="5944-21c0-033a-e3c7" sortIndex="1">
+              <costs>
+                <cost name="Pts" typeId="points" value="3"/>
+              </costs>
+            </entryLink>
+            <entryLink import="true" name="Single Shotgun" hidden="false" id="d6d2-7def-6dde-4484" type="selectionEntry" targetId="3377-e2c2-066a-186c" sortIndex="5"/>
+            <entryLink import="true" name="Caravan Shotgun" hidden="false" id="7051-426f-2a1e-c94c" type="selectionEntry" targetId="be66-eaff-1c55-47a3" sortIndex="6"/>
+            <entryLink import="true" name="Varmint Rifle" hidden="false" id="666b-460f-a15f-4c20" type="selectionEntry" targetId="8eb1-faad-8f82-5aee" sortIndex="4"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1cc7-d116-d7b5-4936"/>
+          </constraints>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="Pts" typeId="points" value="9"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Prime Legionary" hidden="false" id="054a-a5fc-b419-a141">
+      <profiles>
+        <profile name="Prime Legionary" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="4013-90dc-e9ee-09ea">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">6</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">5</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">6</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">4</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">5</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="points" value="11"/>
+      </costs>
+      <entryLinks>
+        <entryLink import="true" name="Legion Prime Armor" hidden="false" id="df00-832f-56c5-d543" type="selectionEntry" targetId="b8e3-77ac-a8d4-8b24"/>
+        <entryLink import="true" name="Legion Grunt Perks" hidden="false" id="2aee-52f0-c63d-133e" type="selectionEntryGroup" targetId="ef5b-4d1c-1ba7-9bf0">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f3fd-7cc4-c352-3868"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Legion Prime Ranged Weapons" id="57fb-83e1-190e-3642" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Hunting Rifle" hidden="false" id="6f17-bb83-a514-82a9" type="selectionEntry" targetId="91e4-900f-581d-fc72" sortIndex="5"/>
+            <entryLink import="true" name="Marksman Carbine" hidden="false" id="e5c7-4eba-2707-8e63" type="selectionEntry" targetId="6ce8-f9c1-7719-799d" sortIndex="6"/>
+            <entryLink import="true" name="Lever-Action Shotgun" hidden="false" id="1510-17de-aa4e-390a" type="selectionEntry" targetId="efd5-a528-5562-9f54" sortIndex="4"/>
+            <entryLink import="true" name="Sawed-Off Shotgun" hidden="false" id="cc0b-6db9-592e-b263" type="selectionEntry" targetId="34ce-7905-9c8a-b88d" sortIndex="3"/>
+            <entryLink import="true" name="10mm Pistol" hidden="false" id="a831-d95c-e116-b887" type="selectionEntry" targetId="a086-c584-6f9c-d7e8" sortIndex="1"/>
+            <entryLink import="true" name="44 Magnum Revolver" hidden="false" id="e1a7-4f6e-6dc9-ecef" type="selectionEntry" targetId="21dd-eeaa-817d-9cc4" sortIndex="2"/>
+            <entryLink import="true" name="Hunting Shotgun" hidden="false" id="b625-dcb9-4557-8a44" type="selectionEntry" targetId="5a16-b3c1-9c99-a09a"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="aeb3-e481-612e-f63d"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Legion Prime Melee Weapons" id="7d58-7e13-a671-bd5b" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Power Fist" hidden="false" id="07b9-18ff-1697-e99c" type="selectionEntry" targetId="cf98-25d0-355f-f4b5" sortIndex="3"/>
+            <entryLink import="true" name="Fire Axe" hidden="false" id="cc85-31b7-1f1e-7f12" type="selectionEntry" targetId="5132-570f-4265-6638" sortIndex="2"/>
+            <entryLink import="true" name="Machete Gladius" hidden="false" id="fd8b-b2f0-6750-d00a" type="selectionEntry" targetId="4f29-fa22-bd90-a659" sortIndex="1">
+              <costs>
+                <cost name="Pts" typeId="points" value="5"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c8a1-cd4a-0ad2-2e1e"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Legion Prime Items" id="996f-10a0-2a3d-1343" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Healing Powder" hidden="false" id="3fc0-2efe-789f-7709" type="selectionEntry" targetId="de31-2ed8-c164-75f7"/>
+            <entryLink import="true" name="Anti-Venom" hidden="false" id="1cd1-62f3-9e44-cc1a" type="selectionEntry" targetId="34db-5a06-f10e-131a"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="4dc2-a4d2-8a62-b017"/>
+          </constraints>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Veteran Legionary" hidden="false" id="88a2-bce7-357b-7629">
+      <profiles>
+        <profile name="Veteran Legionary" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="dc7f-8a7b-7622-c9fe">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">6</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">6</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">6</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">4</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">5</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="points" value="13"/>
+      </costs>
+      <entryLinks>
+        <entryLink import="true" name="Legion Veteran Armor" hidden="false" id="1e57-21cb-ea48-5a3d" type="selectionEntry" targetId="d69e-e756-adfb-5279" sortIndex="1"/>
+        <entryLink import="true" name="Legion Veteran Perks" hidden="false" id="dcd6-2b7a-557f-921c" type="selectionEntryGroup" targetId="c9a0-63df-aa66-5b85" sortIndex="5">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cc6b-bff2-3c76-920c"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Legion Veteran Items" id="a945-06a7-1d46-8bb2" hidden="false" collapsible="true" sortIndex="4">
+          <entryLinks>
+            <entryLink import="true" name="Healing Powder" hidden="false" id="2412-9e1f-e086-ac38" type="selectionEntry" targetId="de31-2ed8-c164-75f7" sortIndex="2"/>
+            <entryLink import="true" name="Anti-Venom" hidden="false" id="bbd4-29ae-762b-9487" type="selectionEntry" targetId="34db-5a06-f10e-131a" sortIndex="1"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="6b15-1329-30b4-128f"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Legion Veteran Melee Weapons" id="7240-bc11-c4f1-9b8b" hidden="false" collapsible="true" sortIndex="2">
+          <entryLinks>
+            <entryLink import="true" name="Machete" hidden="false" id="90e1-1f2c-8b24-ac5f" type="selectionEntry" targetId="3023-f14b-4935-417f" sortIndex="1">
+              <costs>
+                <cost name="Pts" typeId="points" value="1"/>
+              </costs>
+            </entryLink>
+            <entryLink import="true" name="Power Fist" hidden="false" id="26ca-0657-c6aa-8d23" type="selectionEntry" targetId="cf98-25d0-355f-f4b5" sortIndex="4"/>
+            <entryLink import="true" name="Fire Axe" hidden="false" id="cfd1-0018-e61d-3c84" type="selectionEntry" targetId="5132-570f-4265-6638" sortIndex="3"/>
+            <entryLink import="true" name="Chainsaw" hidden="false" id="1340-60f5-6732-bb13" type="selectionEntry" targetId="c4d9-7bfb-3787-67b0" sortIndex="5"/>
+            <entryLink import="true" name="Throwing Spear" hidden="false" id="47ee-8f76-d425-bdff" type="selectionEntry" targetId="a964-7680-f9c4-3782" sortIndex="2">
+              <costs>
+                <cost name="Pts" typeId="points" value="3"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fe15-4bff-34f2-6e81"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Legion Veteran Ranged Weapons" id="809b-eeac-5607-cc8c" hidden="false" collapsible="true" sortIndex="3">
+          <entryLinks>
+            <entryLink import="true" name="Cowboy Repeater" hidden="false" id="97b8-ec5a-05df-af90" type="selectionEntry" targetId="88a4-18d6-a5bc-8105" sortIndex="3"/>
+            <entryLink import="true" name="Hunting Rifle" hidden="false" id="7c48-c2d2-a44e-8e80" type="selectionEntry" targetId="91e4-900f-581d-fc72" sortIndex="6"/>
+            <entryLink import="true" name="Marksman Carbine" hidden="false" id="cdb5-843d-cd74-de3e" type="selectionEntry" targetId="6ce8-f9c1-7719-799d" sortIndex="8"/>
+            <entryLink import="true" name="12.7 Submachine Gun" hidden="false" id="a24b-c9c7-ee9d-45b7" type="selectionEntry" targetId="c3a1-9dc9-9109-e985" sortIndex="7"/>
+            <entryLink import="true" name="44 Magnum Revolver" hidden="false" id="c294-d3b3-ee85-b9e0" type="selectionEntry" targetId="21dd-eeaa-817d-9cc4" sortIndex="1"/>
+            <entryLink import="true" name="12.7 Pistol" hidden="false" id="1b49-6399-ef10-a33d" type="selectionEntry" targetId="3a4f-7dfc-2527-be41" sortIndex="4"/>
+            <entryLink import="true" name="Caravan Shotgun" hidden="false" id="fa6c-952e-5762-ab21" type="selectionEntry" targetId="be66-eaff-1c55-47a3" sortIndex="2"/>
+            <entryLink import="true" name="Hunting Shotgun" hidden="false" id="044f-fd1d-875e-4f87" type="selectionEntry" targetId="5a16-b3c1-9c99-a09a" sortIndex="5"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="61c8-8e80-9414-af21"/>
+          </constraints>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Legionary Decanus" hidden="false" id="22fb-a6c4-8316-339c">
+      <entryLinks>
+        <entryLink import="true" name="Legion Veteran Armor" hidden="false" id="a96f-caf1-dfc5-2b33" type="selectionEntry" targetId="d69e-e756-adfb-5279" sortIndex="1"/>
+        <entryLink import="true" name="Legion Champion perks" hidden="false" id="b903-138a-ffb7-8c5f" type="selectionEntryGroup" targetId="49db-fd8f-fcc2-b89f" sortIndex="5">
+          <constraints>
+            <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="7da4-87fc-fa78-994b"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Legion Decanus Ranged Weapons" id="f0ad-f2c4-4423-6ba8" hidden="false" sortIndex="3" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Cowboy Repeater" hidden="false" id="d7a9-108b-7e2b-1170" type="selectionEntry" targetId="88a4-18d6-a5bc-8105" sortIndex="4"/>
+            <entryLink import="true" name="9mm Submachine Gun" hidden="false" id="b28e-aa38-ed5e-9ba0" type="selectionEntry" targetId="52d6-3f6c-df6c-7285" sortIndex="8"/>
+            <entryLink import="true" name="10mm Submachine Gun" hidden="false" id="46f0-fcd4-992f-bbe6" type="selectionEntry" targetId="d553-14ec-1fc6-87d6" sortIndex="9"/>
+            <entryLink import="true" name="44 Magnum Revolver" hidden="false" id="c618-76ca-425d-a650" type="selectionEntry" targetId="21dd-eeaa-817d-9cc4" sortIndex="2"/>
+            <entryLink import="true" name="10mm Pistol" hidden="false" id="76a8-e20f-0555-9e35" type="selectionEntry" targetId="a086-c584-6f9c-d7e8" sortIndex="5"/>
+            <entryLink import="true" name="Single Shotgun" hidden="false" id="ae46-17c4-e9fd-35ed" type="selectionEntry" targetId="3377-e2c2-066a-186c" sortIndex="1"/>
+            <entryLink import="true" name="Caravan Shotgun" hidden="false" id="86a0-5811-3e15-a279" type="selectionEntry" targetId="be66-eaff-1c55-47a3" sortIndex="3"/>
+            <entryLink import="true" name="Sawed-Off Shotgun" hidden="false" id="7da2-d4e0-ecc1-a579" type="selectionEntry" targetId="34ce-7905-9c8a-b88d" sortIndex="6"/>
+            <entryLink import="true" name="12.7 Pistol" hidden="false" id="2d53-4b70-6e24-d517" type="selectionEntry" targetId="3a4f-7dfc-2527-be41" sortIndex="7"/>
+            <entryLink import="true" name="12.7 Submachine Gun" hidden="false" id="2e3b-fd58-6adc-81ec" type="selectionEntry" targetId="c3a1-9dc9-9109-e985" sortIndex="10"/>
+            <entryLink import="true" name="Hunting Shotgun" hidden="false" id="428b-403a-8e46-739d" type="selectionEntry" targetId="5a16-b3c1-9c99-a09a"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0a81-f081-804a-a7d2"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Legion Decanus Melee Weapons" id="2c8a-98ad-4aa7-4035" hidden="false" sortIndex="2" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Throwing Spear" hidden="false" id="5a5f-d1d3-a279-d374" type="selectionEntry" targetId="a964-7680-f9c4-3782" sortIndex="2">
+              <costs>
+                <cost name="Pts" typeId="points" value="3"/>
+              </costs>
+            </entryLink>
+            <entryLink import="true" name="Machete" hidden="false" id="1eb2-dc06-0adc-7cd1" type="selectionEntry" targetId="3023-f14b-4935-417f" sortIndex="1">
+              <costs>
+                <cost name="Pts" typeId="points" value="1"/>
+              </costs>
+            </entryLink>
+            <entryLink import="true" name="Machete Gladius" hidden="false" id="7e67-5a97-e246-d7e3" type="selectionEntry" targetId="4f29-fa22-bd90-a659" sortIndex="3">
+              <costs>
+                <cost name="Pts" typeId="points" value="4"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ac1c-7031-e37e-b6be"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Legion Decanus Items" id="b49b-02b5-52d6-9323" hidden="false" collapsible="true" sortIndex="4">
+          <entryLinks>
+            <entryLink import="true" name="Healing Powder" hidden="false" id="8002-9b35-f44a-da4c" type="selectionEntry" targetId="de31-2ed8-c164-75f7"/>
+            <entryLink import="true" name="Anti-Venom" hidden="false" id="3619-8472-f196-308b" type="selectionEntry" targetId="34db-5a06-f10e-131a"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="1a31-139d-4624-8efa"/>
+          </constraints>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <profiles>
+        <profile name="Legionary Decanus" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="69b7-53e1-b4fe-7716">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">7</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">7</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">7</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">7</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">7</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">6</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="points" value="20"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Legion Explorer" hidden="false" id="6b92-37a4-ff2e-327e">
+      <rules>
+        <rule name="Explorer" id="b513-25cf-6293-16cf" hidden="false">
+          <description>A Model with this special rule may deploy up to half of the board&apos;s total length as long as they are out of line of sight of Enemy Models.</description>
+        </rule>
+      </rules>
+      <entryLinks>
+        <entryLink import="true" name="Legion Recruit Armor" hidden="false" id="cc08-cf46-25f8-327e" type="selectionEntry" targetId="5bfa-f6e9-3a45-6e5e" sortIndex="1"/>
+        <entryLink import="true" name="Legion Grunt Perks" hidden="false" id="c58b-97af-b799-a3ac" type="selectionEntryGroup" targetId="ef5b-4d1c-1ba7-9bf0" sortIndex="5">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ef80-abbe-5431-c749"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Legion Explorer Ranged Weapons" id="d182-87a0-6492-ae47" hidden="false" sortIndex="3" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Hunting Rifle" hidden="false" id="8733-e7c5-5000-7032" type="selectionEntry" targetId="91e4-900f-581d-fc72"/>
+            <entryLink import="true" name="Cowboy Repeater" hidden="false" id="067a-a837-5af5-bd26" type="selectionEntry" targetId="88a4-18d6-a5bc-8105"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="edd9-16c1-8e37-04eb"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Legion Explorer Melee Weapons" id="f901-c6b2-8be8-471b" hidden="false" sortIndex="2" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Machete" hidden="false" id="f807-a59c-f1cf-ac5b" type="selectionEntry" targetId="3023-f14b-4935-417f">
+              <costs>
+                <cost name="Pts" typeId="points" value="2"/>
+              </costs>
+            </entryLink>
+            <entryLink import="true" name="Throwing Spear" hidden="false" id="4262-3800-ebff-1c51" type="selectionEntry" targetId="a964-7680-f9c4-3782">
+              <costs>
+                <cost name="Pts" typeId="points" value="4"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="13a4-3eba-b0b7-a5df"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Legion Explorer Items" id="80bf-6246-1b0f-abf7" hidden="false" collapsible="true" sortIndex="4">
+          <entryLinks>
+            <entryLink import="true" name="Healing Powder" hidden="false" id="c06e-fb42-f644-f50d" type="selectionEntry" targetId="de31-2ed8-c164-75f7"/>
+            <entryLink import="true" name="Anti-Venom" hidden="false" id="2936-7936-4e15-dbe6" type="selectionEntry" targetId="34db-5a06-f10e-131a"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="15a7-e256-5f5b-b776"/>
+          </constraints>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="Pts" typeId="points" value="14"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Legion Vexillarius" hidden="false" id="8b2d-4ae7-e272-b788">
+      <entryLinks>
+        <entryLink import="true" name="Legion Vexillarius Armor" hidden="false" id="7450-38ae-227d-48dc" type="selectionEntry" targetId="7872-0254-888d-acb2" sortIndex="1"/>
+        <entryLink import="true" name="Legion Champion perks" hidden="false" id="50c5-8430-fa4b-386a" type="selectionEntryGroup" targetId="49db-fd8f-fcc2-b89f" sortIndex="5">
+          <constraints>
+            <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="e61f-4367-85af-d796"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <profiles>
+        <profile name="Legion Vexillarius" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="abc8-a632-7c17-005c">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">6</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">6</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">6</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">7</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">7</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">6</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Legion Vexillarius Melee Weapons" id="f636-d109-1a8d-8d53" hidden="false" sortIndex="2" collapsible="true">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="172f-8215-d936-ccd3"/>
+          </constraints>
+          <entryLinks>
+            <entryLink import="true" name="Machete" hidden="false" id="bb7d-f546-5e16-aaba" type="selectionEntry" targetId="3023-f14b-4935-417f">
+              <costs>
+                <cost name="Pts" typeId="points" value="2"/>
+              </costs>
+            </entryLink>
+            <entryLink import="true" name="Machete Gladius" hidden="false" id="4a3d-0b01-3342-0ac1" type="selectionEntry" targetId="4f29-fa22-bd90-a659">
+              <costs>
+                <cost name="Pts" typeId="points" value="5"/>
+              </costs>
+            </entryLink>
+            <entryLink import="true" name="Ripper" hidden="false" id="a6e4-6b2e-4f3a-0f07" type="selectionEntry" targetId="c584-e9c7-eaa4-21ab"/>
+          </entryLinks>
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="Vexillarius Pole" hidden="false" id="084f-70f1-a0e6-0c49">
+              <profiles>
+                <profile name="Vexillarius Pole" typeId="d233-0653-f762-e538" typeName="Weapon" hidden="false" id="ca34-4f9f-8357-a566">
+                  <characteristics>
+                    <characteristic name="R" typeId="b3c1-2707-e74d-88f6">3</characteristic>
+                    <characteristic name="AP" typeId="8c5e-9516-a499-63f5">0</characteristic>
+                    <characteristic name="D" typeId="7f27-f5c3-9c54-de65">1</characteristic>
+                    <characteristic name="KYWRD" typeId="cfcb-ec22-834e-7336">Reach,Bayonet</characteristic>
+                    <characteristic name="WPN Dice" typeId="0255-21c0-4ef7-efa2">3</characteristic>
+                    <characteristic name="RW/MW" typeId="b356-3224-2f16-54c7">Ranged</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <costs>
+                <cost name="Pts" typeId="points" value="9"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Reach" id="0223-39f4-2b9a-f6f9" hidden="false" type="rule" targetId="3a1e-a90c-f656-d9ef"/>
+                <infoLink name="Bayonet" id="f757-df7b-4bac-4e0f" hidden="false" type="rule" targetId="231b-4e6a-796b-9c64"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Legion Vexillarius Ranged Weapons" id="5e2f-019a-f5e1-9767" hidden="false" sortIndex="3" collapsible="true">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="84d5-300b-7faf-f3b4"/>
+          </constraints>
+          <entryLinks>
+            <entryLink import="true" name="Sniper Rifle" hidden="false" id="1fef-602e-4a32-c403" type="selectionEntry" targetId="d898-ced9-0391-9a17"/>
+            <entryLink import="true" name="Marksman Carbine" hidden="false" id="5b28-cf2a-0a5e-6b94" type="selectionEntry" targetId="6ce8-f9c1-7719-799d"/>
+            <entryLink import="true" name="9mm Submachine Gun" hidden="false" id="b64e-aa58-9c9c-8bcb" type="selectionEntry" targetId="52d6-3f6c-df6c-7285"/>
+            <entryLink import="true" name="9mm Pistol" hidden="false" id="771f-ea46-f654-4e37" type="selectionEntry" targetId="2228-ff8e-bb2f-ed44"/>
+            <entryLink import="true" name="10mm Submachine Gun" hidden="false" id="a068-b752-07a8-dc8e" type="selectionEntry" targetId="d553-14ec-1fc6-87d6"/>
+            <entryLink import="true" name="12.7 Submachine Gun" hidden="false" id="cf69-03d9-457e-0af3" type="selectionEntry" targetId="c3a1-9dc9-9109-e985"/>
+            <entryLink import="true" name="Service Rifle" hidden="false" id="293f-355c-9ce0-3d90" type="selectionEntry" targetId="f468-1fab-8fb2-b459"/>
+            <entryLink import="true" name="Hunting Shotgun" hidden="false" id="0ffb-d7fc-c241-b675" type="selectionEntry" targetId="5a16-b3c1-9c99-a09a"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Legion Vexillarius Items" id="5eac-354f-afa0-04b7" hidden="false" collapsible="true" sortIndex="4">
+          <entryLinks>
+            <entryLink import="true" name="Healing Powder" hidden="false" id="1906-05eb-34ad-91fb" type="selectionEntry" targetId="de31-2ed8-c164-75f7"/>
+            <entryLink import="true" name="Anti-Venom" hidden="false" id="8c0c-6f0a-212e-413a" type="selectionEntry" targetId="34db-5a06-f10e-131a"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="30cc-f31b-2e3b-b3f2"/>
+          </constraints>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="Pts" typeId="points" value="15"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Legion Praetorian Bodyguard" hidden="false" id="6d8c-b412-7bfb-f59f">
+      <selectionEntries>
+        <selectionEntry type="upgrade" import="true" name="Praetorian Armor" hidden="false" id="b63a-b505-9fe3-3eca">
+          <profiles>
+            <profile name="Praetorian Armor" typeId="0245-4aca-35ee-d167" typeName="Armor" hidden="false" id="d4fe-9494-c28e-914b">
+              <characteristics>
+                <characteristic name="Armor Resistance" typeId="fc78-9fd5-7c3b-beac">Ballistic(2), Melee(2)</characteristic>
+                <characteristic name="Armor Save" typeId="9c10-ac21-1cf0-920d">7+</characteristic>
+                <characteristic name="Armor Threshold" typeId="7c73-4716-cc08-1667">2</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7dc6-cd72-e319-e10a-min"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7dc6-cd72-e319-e10a-max"/>
+          </constraints>
+        </selectionEntry>
+      </selectionEntries>
+      <rules>
+        <rule name="Praetorians! To me!" id="a2f4-951c-a1f3-6416" hidden="false">
+          <description>When a friendly Leader model is within 6 inches and line of sight to this model, any damage dealt to that Leader model may instead be put onto this model. 
+
+Whenever a LEADER Model within 12 inches performs a charge action, this model may also charge the same model as long as it is eligible to.</description>
+        </rule>
+      </rules>
+      <profiles>
+        <profile name="Legion Praetorian Bodyguard" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="0822-590b-d57d-aa96">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">8</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">7</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">7</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">6</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">6</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">7</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="points" value="30"/>
+      </costs>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Legion Praetorian Melee Weapons" id="b6f5-2e6a-2009-ea23" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Ballistic Fist" hidden="false" id="2f8f-5e76-1e4b-f70c" type="selectionEntry" targetId="5269-ca8c-1574-4fd3"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d285-8c19-3469-a10c"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Legion Praetorian Ranged Weapons" id="cd99-b2b0-918e-b3cd" hidden="false" collapsible="true">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9d0d-1018-4330-32c3"/>
+          </constraints>
+          <entryLinks>
+            <entryLink import="true" name="Trail Carbine" hidden="false" id="9e74-5f2b-c8ea-b49c" type="selectionEntry" targetId="ef0c-1030-7cf7-6fe1"/>
+            <entryLink import="true" name="12.7 Submachine Gun" hidden="false" id="1d82-45fb-c259-fc32" type="selectionEntry" targetId="c3a1-9dc9-9109-e985"/>
+            <entryLink import="true" name="Hunting Shotgun" hidden="false" id="c291-8cba-b8f8-ac66" type="selectionEntry" targetId="5a16-b3c1-9c99-a09a"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Legion Praetorian Items" id="f936-9c62-2553-5e0f" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Pulse Grenade" hidden="false" id="340b-57ce-8c8c-c614" type="selectionEntry" targetId="5ec7-fd82-74bb-256a" sortIndex="1"/>
+            <entryLink import="true" name="Anti-Venom" hidden="false" id="e932-979c-2afd-40c1" type="selectionEntry" targetId="34db-5a06-f10e-131a" sortIndex="2"/>
+            <entryLink import="true" name="Dynamite" hidden="false" id="26de-0756-b564-aa46" type="selectionEntry" targetId="7243-47eb-2823-470a" sortIndex="3"/>
+            <entryLink import="true" name="Frag Grenade" hidden="false" id="96d0-4f32-6381-54ea" type="selectionEntry" targetId="0585-76e8-7514-5bc9" sortIndex="5"/>
+            <entryLink import="true" name="Healing Powder" hidden="false" id="7646-1c7d-a6d4-7816" type="selectionEntry" targetId="de31-2ed8-c164-75f7" sortIndex="4"/>
+            <entryLink import="true" name="Plasma Grenade" hidden="false" id="9576-c09f-03c5-7198" type="selectionEntry" targetId="6800-eb8d-ea50-be04" sortIndex="6"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="c509-5fc1-e76e-4209"/>
+          </constraints>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink import="true" name="Legion Champion perks" hidden="false" id="f360-7153-247e-772f" type="selectionEntryGroup" targetId="49db-fd8f-fcc2-b89f"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Legion Hound Master" hidden="false" id="271a-36ae-ce61-407f">
+      <entryLinks>
+        <entryLink import="true" name="Legion Veteran Perks" hidden="false" id="a8d4-1069-cdce-79dd" type="selectionEntryGroup" targetId="c9a0-63df-aa66-5b85">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9335-1522-40e9-ddb2"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Legion Veteran Armor" hidden="false" id="f347-fb20-06b9-53b8" type="selectionEntry" targetId="d69e-e756-adfb-5279"/>
+      </entryLinks>
+      <profiles>
+        <profile name="Hound Master" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="6bf6-38fd-34b1-fe48">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">6</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">6</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">6</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">4</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">5</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Hound Master Melee Weapons" id="1856-6727-8cd2-bab2" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Machete" hidden="false" id="1b00-276f-aaa0-82c2" type="selectionEntry" targetId="3023-f14b-4935-417f" sortIndex="1">
+              <costs>
+                <cost name="Pts" typeId="points" value="1"/>
+              </costs>
+            </entryLink>
+            <entryLink import="true" name="Throwing Spear" hidden="false" id="ff3c-fece-a81e-f300" type="selectionEntry" targetId="a964-7680-f9c4-3782" sortIndex="2">
+              <costs>
+                <cost name="Pts" typeId="points" value="5"/>
+              </costs>
+            </entryLink>
+            <entryLink import="true" name="Machete Gladius" hidden="false" id="da67-19ab-17a3-394d" type="selectionEntry" targetId="4f29-fa22-bd90-a659">
+              <costs>
+                <cost name="Pts" typeId="points" value="5"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d72b-cea4-277e-e377"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Hound Master Ranged Weapons" id="897a-cc7a-7047-ec4b" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Cowboy Repeater" hidden="false" id="eec9-a4b4-ee36-0b04" type="selectionEntry" targetId="88a4-18d6-a5bc-8105" sortIndex="3"/>
+            <entryLink import="true" name="9mm Pistol" hidden="false" id="524c-9630-687a-bb5f" type="selectionEntry" targetId="2228-ff8e-bb2f-ed44" sortIndex="1"/>
+            <entryLink import="true" name="10mm Pistol" hidden="false" id="e252-0982-0f59-1d4d" type="selectionEntry" targetId="a086-c584-6f9c-d7e8" sortIndex="4"/>
+            <entryLink import="true" name="Caravan Shotgun" hidden="false" id="4be9-e97f-6a40-56f4" type="selectionEntry" targetId="be66-eaff-1c55-47a3" sortIndex="2"/>
+            <entryLink import="true" name="Caravan Shotgun" hidden="false" id="b49e-118d-5b17-17d1" type="selectionEntry" targetId="be66-eaff-1c55-47a3"/>
+            <entryLink import="true" name="Sawed-Off Shotgun" hidden="false" id="49be-d7f8-3c6e-da97" type="selectionEntry" targetId="34ce-7905-9c8a-b88d"/>
+            <entryLink import="true" name="Single Shotgun" hidden="false" id="7ebb-dac6-71c3-5955" type="selectionEntry" targetId="3377-e2c2-066a-186c"/>
+            <entryLink import="true" name="Hunting Shotgun" hidden="false" id="47e6-2e00-5a99-b208" type="selectionEntry" targetId="5a16-b3c1-9c99-a09a"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fea4-aa1d-9f66-f4c2"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Legion Veteran Items" id="f326-563e-d8d5-393e" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Healing Powder" hidden="false" id="b7d6-ad2a-ce28-65d2" type="selectionEntry" targetId="de31-2ed8-c164-75f7" sortIndex="2"/>
+            <entryLink import="true" name="Anti-Venom" hidden="false" id="d676-50ce-1da0-e7de" type="selectionEntry" targetId="34db-5a06-f10e-131a" sortIndex="1"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="c694-6ba2-7d6c-e214"/>
+          </constraints>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <rules>
+        <rule name="Master of the Hounds" id="770a-dbed-3859-26ab" hidden="false">
+          <description>At the start of this model&apos;s activation, up to two models within 12 inches and line of sight with the name &quot;Legion Hounds&quot; may make a free movement action. Any &quot;Legion Hounds&quot; within line of sight will use the Hound Master for any Charisma or Intelligence tests.</description>
+        </rule>
+      </rules>
+      <costs>
+        <cost name="Pts" typeId="points" value="15"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Legion Hound" hidden="false" id="1c07-b098-60dd-7634">
+      <profiles>
+        <profile name="Legion Hound" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="91ed-8363-45e3-f4ac">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">6</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">8</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">6</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">1</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">1</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">6</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Race:Animal" id="4c2c-63cc-44b4-c0f3" hidden="false" type="rule" targetId="0a5f-81af-69b0-c011"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry type="upgrade" import="true" name="Legion Hound Bite" hidden="false" id="8202-92f3-479b-96a8">
+          <profiles>
+            <profile name="Legion Hound Bite" typeId="d233-0653-f762-e538" typeName="Weapon" hidden="false" id="f3c2-a0a3-b7b9-0b9e">
+              <characteristics>
+                <characteristic name="R" typeId="b3c1-2707-e74d-88f6">4</characteristic>
+                <characteristic name="AP" typeId="8c5e-9516-a499-63f5">0</characteristic>
+                <characteristic name="D" typeId="7f27-f5c3-9c54-de65">1</characteristic>
+                <characteristic name="KYWRD" typeId="cfcb-ec22-834e-7336"/>
+                <characteristic name="WPN Dice" typeId="0255-21c0-4ef7-efa2">4</characteristic>
+                <characteristic name="RW/MW" typeId="b356-3224-2f16-54c7">Melee</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5b5a-4bdd-491f-acf5-min"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5b5a-4bdd-491f-acf5-max"/>
+          </constraints>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="Pts" typeId="points" value="10"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Legion Recruit Armor" hidden="false" id="5bfa-f6e9-3a45-6e5e">
+      <profiles>
+        <profile name="Legion Recruit Armor" typeId="0245-4aca-35ee-d167" typeName="Armor" hidden="false" id="fabf-96e4-a244-fc6e">
+          <characteristics>
+            <characteristic name="Armor Resistance" typeId="fc78-9fd5-7c3b-beac">Ballistic(1), Melee(1)</characteristic>
+            <characteristic name="Armor Save" typeId="9c10-ac21-1cf0-920d">8+</characteristic>
+            <characteristic name="Armor Threshold" typeId="7c73-4716-cc08-1667">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <constraints>
+        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c8ae-b0ea-517a-6e9e-min"/>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c8ae-b0ea-517a-6e9e-max"/>
+      </constraints>
+      <costs>
+        <cost name="Pts" typeId="points" value="2"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Legion Prime Armor" hidden="false" id="b8e3-77ac-a8d4-8b24">
+      <profiles>
+        <profile name="Legion Prime Armor" typeId="0245-4aca-35ee-d167" typeName="Armor" hidden="false" id="5ecc-3912-7686-3e6f">
+          <characteristics>
+            <characteristic name="Armor Resistance" typeId="fc78-9fd5-7c3b-beac">Ballistic(1), Melee(1)</characteristic>
+            <characteristic name="Armor Save" typeId="9c10-ac21-1cf0-920d">7+</characteristic>
+            <characteristic name="Armor Threshold" typeId="7c73-4716-cc08-1667">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <constraints>
+        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e131-7e70-15ae-5d6d-min"/>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e131-7e70-15ae-5d6d-max"/>
+      </constraints>
+      <costs>
+        <cost name="Pts" typeId="points" value="3"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Legion Veteran Armor" hidden="false" id="d69e-e756-adfb-5279">
+      <constraints>
+        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a3e2-1e5b-64af-a2d1-min"/>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a3e2-1e5b-64af-a2d1-max"/>
+      </constraints>
+      <profiles>
+        <profile name="Legion Veteran Armor" typeId="0245-4aca-35ee-d167" typeName="Armor" hidden="false" id="4518-3191-461e-8840">
+          <characteristics>
+            <characteristic name="Armor Resistance" typeId="fc78-9fd5-7c3b-beac">Ballistic(1), Melee(1)</characteristic>
+            <characteristic name="Armor Save" typeId="9c10-ac21-1cf0-920d">7+</characteristic>
+            <characteristic name="Armor Threshold" typeId="7c73-4716-cc08-1667">2</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="points" value="5"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Legion Vexillarius Armor" hidden="false" id="7872-0254-888d-acb2">
+      <costs>
+        <cost name="Pts" typeId="points" value="5"/>
+      </costs>
+      <profiles>
+        <profile name="Legion Veteran Armor" typeId="0245-4aca-35ee-d167" typeName="Armor" hidden="false" id="4d70-ab80-afd2-8dcd">
+          <characteristics>
+            <characteristic name="Armor Resistance" typeId="fc78-9fd5-7c3b-beac">Ballistic(1), Melee(1)</characteristic>
+            <characteristic name="Armor Save" typeId="9c10-ac21-1cf0-920d">7+</characteristic>
+            <characteristic name="Armor Threshold" typeId="7c73-4716-cc08-1667">2</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <constraints>
+        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2bc6-584f-2541-e94d-min"/>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2bc6-584f-2541-e94d-max"/>
+      </constraints>
+      <rules>
+        <rule name="Vexillarius of the Legion" id="e276-f102-7167-362e" hidden="false">
+          <description>Friendly LEGION Models within 12 inches and line of sight has +1 to Charisma.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="For the Legion!" hidden="false" id="32b5-f4d9-1e3f-217d">
+      <constraints>
+        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="de60-a904-71bb-b367-min"/>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="de60-a904-71bb-b367-max"/>
+      </constraints>
+      <rules>
+        <rule name="For the Legion!" id="0b04-9e1c-b117-b399" hidden="false">
+          <description>When this model is in Melee Combat with another friendly CAESAR&apos;S LEGION model, they both gain +1 WPN Dice on their Melee weapons.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <sharedSelectionEntryGroups>
+    <selectionEntryGroup name="Legion Leader Perks" id="4d6c-0cc7-2fae-7fb4" hidden="false" collapsible="true">
+      <entryLinks>
+        <entryLink import="true" name="Alertness" hidden="false" id="2890-fa92-3c75-81c9" type="selectionEntry" targetId="5129-0c17-1a5d-f9db" sortIndex="1">
+          <costs>
+            <cost name="Pts" typeId="points" value="2"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0f70-0331-fed6-2224"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Lucky Critical" hidden="false" id="1256-99ec-4e61-25e8" type="selectionEntry" targetId="7de1-c580-d7e3-b181" sortIndex="2">
+          <costs>
+            <cost name="Pts" typeId="points" value="3"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8982-cb5c-7f89-4d2f"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Better Criticals" hidden="false" id="3409-ca7d-f45a-321b" type="selectionEntry" targetId="fae1-fc46-45dd-60e3" sortIndex="3">
+          <costs>
+            <cost name="Pts" typeId="points" value="4"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="30d3-f91b-27a3-0464"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Animal Friend" hidden="false" id="e961-4c4d-5e5a-b2c5" type="selectionEntry" targetId="9f4c-51f2-3dea-72d8" sortIndex="5">
+          <costs>
+            <cost name="Pts" typeId="points" value="6"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1fcc-c52e-1f83-007e"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Light Step" hidden="false" id="bea3-727f-ffc9-4ef0" type="selectionEntry" targetId="2ac5-e86e-08c4-9d02" sortIndex="6">
+          <costs>
+            <cost name="Pts" typeId="points" value="6"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="17eb-528e-faf8-e316"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Nerves of Steel" hidden="false" id="feec-c55c-831c-d893" type="selectionEntry" targetId="2fde-11fe-67a9-66a0" sortIndex="7">
+          <costs>
+            <cost name="Pts" typeId="points" value="6"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2231-5547-0da2-af90"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Concentrated Fire" hidden="false" id="fcbf-b1e7-082e-6c24" type="selectionEntry" targetId="cf40-72df-2712-8cdd" sortIndex="8">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="dabe-b333-9a59-eba0"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Shotgun Surgeon" hidden="false" id="39d6-e998-5a2b-2808" type="selectionEntry" targetId="5aa0-8691-849d-677f" sortIndex="9">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="da32-f0db-b33e-7983"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Tribal Wisdom" hidden="false" id="35fc-63e9-7729-0143" type="selectionEntry" targetId="0299-ec98-0f14-02e4" sortIndex="11">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b9b3-eb90-8d25-e2f1"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Living Anatomy" hidden="false" id="5845-db28-7ab0-5780" type="selectionEntry" targetId="8cfd-a585-7512-b062" sortIndex="12">
+          <costs>
+            <cost name="Pts" typeId="points" value="9"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9c99-d138-818b-46da"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Demolition Expert" hidden="false" id="c3be-4949-4987-54b0" type="selectionEntry" targetId="981f-7ba8-607a-155e" sortIndex="13">
+          <costs>
+            <cost name="Pts" typeId="points" value="10"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2fd5-a003-d887-a1ee"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Intense Training" hidden="false" id="0230-6f02-543e-c576" type="selectionEntry" targetId="ca48-ada7-8bb2-9d44" sortIndex="14">
+          <costs>
+            <cost name="Pts" typeId="points" value="10"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="814c-68bd-5521-47a3"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Cowboy" hidden="false" id="f91e-922c-29fe-9fed" type="selectionEntry" targetId="e804-9474-4c90-b1da" sortIndex="16">
+          <costs>
+            <cost name="Pts" typeId="points" value="11"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f2a1-61d8-434f-98c7"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f669-4e4f-95b4-5cc5"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Run&apos;N&apos;Gun" hidden="false" id="8637-dadb-63a4-35cb" type="selectionEntry" targetId="62a1-affc-556c-6c0b" sortIndex="17">
+          <costs>
+            <cost name="Pts" typeId="points" value="11"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cdb1-846e-3385-43c0"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Ferocious Loyalty" hidden="false" id="22ac-07e7-70c2-bd43" type="selectionEntry" targetId="1bf9-b0af-d540-a337" sortIndex="18">
+          <costs>
+            <cost name="Pts" typeId="points" value="12"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="173a-ebe6-313c-c079"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Unstoppable Force" hidden="false" id="82e4-a8d4-4a5c-37f8" type="selectionEntry" targetId="0473-f524-ac00-8fa3" sortIndex="20">
+          <costs>
+            <cost name="Pts" typeId="points" value="12"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="90bd-06f9-a1cf-09d8"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Adamantium Skeleton" hidden="false" id="da22-9674-d60e-bb6d" type="selectionEntry" targetId="74e8-89ff-ffa5-a354" sortIndex="21">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="044f-5c1e-3508-df2b"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Grim Reaper&apos;s Sprint" hidden="false" id="3f65-f531-2929-27d2" type="selectionEntry" targetId="0d96-b58f-159c-6e06" sortIndex="4">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1f20-2b1e-72e9-f6f0"/>
+          </constraints>
+          <costs>
+            <cost name="Pts" typeId="points" value="5"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Toughness" hidden="false" id="e513-1be8-e965-7c98" type="selectionEntry" targetId="fdd0-e3ff-eb0a-5e65" sortIndex="22">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9eed-24a0-42fb-e73e"/>
+          </constraints>
+          <costs>
+            <cost name="Pts" typeId="points" value="15"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Stone Wall" hidden="false" id="a84a-aada-7616-5011" type="selectionEntry" targetId="a0c3-93b6-4e43-6aaa" sortIndex="10">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Life Giver" hidden="false" id="188e-b2c6-c5a0-f7c0" type="selectionEntry" targetId="7de1-6cd2-12f0-a08a" sortIndex="23">
+          <costs>
+            <cost name="Pts" typeId="points" value="18"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Splash Damage" hidden="false" id="ed04-e948-f8c7-b8a4" type="selectionEntry" targetId="7525-e6e4-d3ae-549b" sortIndex="15">
+          <costs>
+            <cost name="Pts" typeId="points" value="10"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Slayer" hidden="false" id="9b41-1f6b-01f3-8d07" type="selectionEntry" targetId="0d19-ceeb-4ae1-906f" sortIndex="19">
+          <costs>
+            <cost name="Pts" typeId="points" value="12"/>
+          </costs>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Legion Veteran Perks" id="c9a0-63df-aa66-5b85" hidden="false" collapsible="true">
+      <entryLinks>
+        <entryLink import="true" name="Adamantium Skeleton" hidden="false" id="6a53-b21b-dddd-64e4" type="selectionEntry" targetId="74e8-89ff-ffa5-a354" sortIndex="13"/>
+        <entryLink import="true" name="Alertness" hidden="false" id="eb64-4efb-3b6e-a2ad" type="selectionEntry" targetId="5129-0c17-1a5d-f9db" sortIndex="1">
+          <costs>
+            <cost name="Pts" typeId="points" value="2"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Lucky Critical" hidden="false" id="9338-9fad-6338-073c" type="selectionEntry" targetId="7de1-c580-d7e3-b181" sortIndex="2">
+          <costs>
+            <cost name="Pts" typeId="points" value="3"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Living Anatomy" hidden="false" id="a9af-6f38-0df8-f6bb" type="selectionEntry" targetId="8cfd-a585-7512-b062" sortIndex="8">
+          <costs>
+            <cost name="Pts" typeId="points" value="9"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Run&apos;N&apos;Gun" hidden="false" id="ef8a-ccff-4dc4-3106" type="selectionEntry" targetId="62a1-affc-556c-6c0b" sortIndex="10">
+          <costs>
+            <cost name="Pts" typeId="points" value="11"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Cowboy" hidden="false" id="d226-0d89-2390-9b09" type="selectionEntry" targetId="e804-9474-4c90-b1da" sortIndex="9">
+          <costs>
+            <cost name="Pts" typeId="points" value="11"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Light Step" hidden="false" id="35be-084c-107e-bfef" type="selectionEntry" targetId="2ac5-e86e-08c4-9d02" sortIndex="4">
+          <costs>
+            <cost name="Pts" typeId="points" value="6"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Tribal Wisdom" hidden="false" id="395b-ff4d-904d-84fa" type="selectionEntry" targetId="0299-ec98-0f14-02e4" sortIndex="7">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Unstoppable Force" hidden="false" id="1a50-466b-ce4d-bb55" type="selectionEntry" targetId="0473-f524-ac00-8fa3" sortIndex="12">
+          <costs>
+            <cost name="Pts" typeId="points" value="12"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Ferocious Loyalty" hidden="false" id="9488-ed0a-76bc-8b21" type="selectionEntry" targetId="1bf9-b0af-d540-a337" sortIndex="11">
+          <costs>
+            <cost name="Pts" typeId="points" value="12"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Concentrated Fire" hidden="false" id="186c-9cb8-9f7a-6084" type="selectionEntry" targetId="cf40-72df-2712-8cdd" sortIndex="6">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Nerves of Steel" hidden="false" id="bd8a-29d4-f786-420a" type="selectionEntry" targetId="2fde-11fe-67a9-66a0" sortIndex="5">
+          <costs>
+            <cost name="Pts" typeId="points" value="6"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Animal Friend" hidden="false" id="d8ca-ab5f-0c73-2218" type="selectionEntry" targetId="9f4c-51f2-3dea-72d8" sortIndex="3">
+          <costs>
+            <cost name="Pts" typeId="points" value="6"/>
+          </costs>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Legion Grunt Perks" id="ef5b-4d1c-1ba7-9bf0" hidden="false" collapsible="true">
+      <entryLinks>
+        <entryLink import="true" name="Run&apos;N&apos;Gun" hidden="false" id="7c56-c958-565f-6787" type="selectionEntry" targetId="62a1-affc-556c-6c0b" sortIndex="5">
+          <costs>
+            <cost name="Pts" typeId="points" value="11"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Lucky Critical" hidden="false" id="6477-2ff7-3fdb-6270" type="selectionEntry" targetId="7de1-c580-d7e3-b181" sortIndex="2">
+          <costs>
+            <cost name="Pts" typeId="points" value="3"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Alertness" hidden="false" id="f967-e77d-8a2e-1526" type="selectionEntry" targetId="5129-0c17-1a5d-f9db" sortIndex="1">
+          <costs>
+            <cost name="Pts" typeId="points" value="2"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Living Anatomy" hidden="false" id="7136-207e-9076-f4be" type="selectionEntry" targetId="8cfd-a585-7512-b062" sortIndex="4">
+          <costs>
+            <cost name="Pts" typeId="points" value="9"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Shotgun Surgeon" hidden="false" id="10e1-089d-23b5-e219" type="selectionEntry" targetId="5aa0-8691-849d-677f" sortIndex="3">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Legion Champion perks" id="49db-fd8f-fcc2-b89f" hidden="false" collapsible="true">
+      <entryLinks>
+        <entryLink import="true" name="Alertness" hidden="false" id="91de-c4e7-efaf-9ab4" type="selectionEntry" targetId="5129-0c17-1a5d-f9db" sortIndex="1">
+          <costs>
+            <cost name="Pts" typeId="points" value="2"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="af01-be2f-5c1f-edaa"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Lucky Critical" hidden="false" id="1de3-7441-bd1e-3527" type="selectionEntry" targetId="7de1-c580-d7e3-b181" sortIndex="2">
+          <costs>
+            <cost name="Pts" typeId="points" value="3"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5607-8f20-95c3-8034"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Animal Friend" hidden="false" id="02ac-f153-0c38-013a" type="selectionEntry" targetId="9f4c-51f2-3dea-72d8" sortIndex="4">
+          <costs>
+            <cost name="Pts" typeId="points" value="6"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="48c0-00d3-0e3e-aace"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Light Step" hidden="false" id="9f4a-26ec-7914-2de2" type="selectionEntry" targetId="2ac5-e86e-08c4-9d02" sortIndex="5">
+          <costs>
+            <cost name="Pts" typeId="points" value="6"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cd6e-af49-8240-5c4c"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Nerves of Steel" hidden="false" id="31df-7444-8d82-7744" type="selectionEntry" targetId="2fde-11fe-67a9-66a0" sortIndex="6">
+          <costs>
+            <cost name="Pts" typeId="points" value="6"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d4d4-db70-9529-c0ed"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Concentrated Fire" hidden="false" id="0e1c-b4f0-f99c-27fd" type="selectionEntry" targetId="cf40-72df-2712-8cdd" sortIndex="7">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5587-6065-e8e5-bc3b"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Tribal Wisdom" hidden="false" id="12ad-ab5c-8930-915b" type="selectionEntry" targetId="0299-ec98-0f14-02e4" sortIndex="9">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="dbe9-8aae-dac1-0893"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Living Anatomy" hidden="false" id="c2a9-0e5d-5574-9290" type="selectionEntry" targetId="8cfd-a585-7512-b062" sortIndex="10">
+          <costs>
+            <cost name="Pts" typeId="points" value="9"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7b9b-c2b0-4769-25c4"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Cowboy" hidden="false" id="b3e0-c4a5-6ac2-3912" type="selectionEntry" targetId="e804-9474-4c90-b1da" sortIndex="13">
+          <costs>
+            <cost name="Pts" typeId="points" value="11"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="16d1-df5e-300b-065a"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e37f-c4a3-e84b-baa4"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Run&apos;N&apos;Gun" hidden="false" id="75f1-ea0d-929b-db34" type="selectionEntry" targetId="62a1-affc-556c-6c0b" sortIndex="14">
+          <costs>
+            <cost name="Pts" typeId="points" value="11"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c547-908c-a68d-71fa"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Ferocious Loyalty" hidden="false" id="cbd0-0241-b621-2f8a" type="selectionEntry" targetId="1bf9-b0af-d540-a337" sortIndex="15">
+          <costs>
+            <cost name="Pts" typeId="points" value="12"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8b48-3147-ec74-9c26"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Unstoppable Force" hidden="false" id="9653-861e-2e5a-a4ae" type="selectionEntry" targetId="0473-f524-ac00-8fa3" sortIndex="16">
+          <costs>
+            <cost name="Pts" typeId="points" value="12"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1202-4c48-eb82-f78e"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Adamantium Skeleton" hidden="false" id="9deb-2b64-e63f-28b6" type="selectionEntry" targetId="74e8-89ff-ffa5-a354" sortIndex="17">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="423d-666c-8a76-5f1d"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Better Criticals" hidden="false" id="3661-4dea-073e-ef20" type="selectionEntry" targetId="fae1-fc46-45dd-60e3" sortIndex="3">
+          <costs>
+            <cost name="Pts" typeId="points" value="4"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7342-ebbb-1654-ce22"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Intense Training" hidden="false" id="d967-c83a-e498-dce8" type="selectionEntry" targetId="ca48-ada7-8bb2-9d44" sortIndex="12">
+          <costs>
+            <cost name="Pts" typeId="points" value="10"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f3f4-c9ce-3b12-a0e9"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Shotgun Surgeon" hidden="false" id="22ba-032c-119d-2d08" type="selectionEntry" targetId="5aa0-8691-849d-677f" sortIndex="8">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7c6a-2805-5067-7c6c"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Demolition Expert" hidden="false" id="6ea2-2d86-14b4-6356" type="selectionEntry" targetId="981f-7ba8-607a-155e" sortIndex="11">
+          <costs>
+            <cost name="Pts" typeId="points" value="10"/>
+          </costs>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6c9c-2a51-819c-c621"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+  </sharedSelectionEntryGroups>
+  <entryLinks>
+    <entryLink import="true" name="Centurion" hidden="false" id="15f5-f825-4fa5-6a37" type="selectionEntry" targetId="85cc-454c-ea26-eb1f">
+      <categoryLinks>
+        <categoryLink targetId="default-category" id="3b8c-4544-873a-e13b" primary="true" name="Leader"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Legion Explorer" hidden="false" id="677e-ca7f-43cc-c2e3" type="selectionEntry" targetId="6b92-37a4-ff2e-327e">
+      <categoryLinks>
+        <categoryLink targetId="9563-6ca6-6881-0440" id="d2aa-f09f-291b-a148" primary="true" name="Grunt"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Legion Vexillarius" hidden="false" id="7b71-02ce-d89e-ca8e" type="selectionEntry" targetId="8b2d-4ae7-e272-b788">
+      <categoryLinks>
+        <categoryLink targetId="766c-af84-bc3c-2a4f" id="20a2-851b-2f06-7e37" primary="true" name="Champion"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Legionary Decanus" hidden="false" id="4a7a-6303-99e6-bb5a" type="selectionEntry" targetId="22fb-a6c4-8316-339c">
+      <categoryLinks>
+        <categoryLink targetId="766c-af84-bc3c-2a4f" id="2170-26d7-dd83-f7fc" primary="true" name="Champion"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Recruit Legionairy" hidden="false" id="22b4-e9ad-0239-7f52" type="selectionEntry" targetId="e454-75a4-b691-8902">
+      <categoryLinks>
+        <categoryLink targetId="9563-6ca6-6881-0440" id="2b23-4342-687e-6539" primary="true" name="Grunt"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Veteran Legionairy" hidden="false" id="f5ee-6bc2-9cf1-d469" type="selectionEntry" targetId="88a2-bce7-357b-7629">
+      <categoryLinks>
+        <categoryLink targetId="1f54-38c2-c881-c9a3" id="8825-9125-5425-b185" primary="true" name="Veteran"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Prime Legionary" hidden="false" id="0c53-0aa8-2989-4ee0" type="selectionEntry" targetId="054a-a5fc-b419-a141">
+      <categoryLinks>
+        <categoryLink targetId="9563-6ca6-6881-0440" id="06bc-187c-f15f-5320" primary="true" name="Grunt"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Legion Praetorian Bodyguard" hidden="false" id="65a7-912a-dfca-df75" type="selectionEntry" targetId="6d8c-b412-7bfb-f59f">
+      <categoryLinks>
+        <categoryLink targetId="766c-af84-bc3c-2a4f" id="feed-e64e-24e7-bff5" primary="true" name="Champion"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Legion Hound" hidden="false" id="9a62-376d-9a6c-b3c2" type="selectionEntry" targetId="1c07-b098-60dd-7634">
+      <categoryLinks>
+        <categoryLink targetId="9563-6ca6-6881-0440" id="6975-30ee-fb80-a9dc" primary="true" name="Grunt"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Legion Hound Master" hidden="false" id="afd1-adf6-d1d4-346b" type="selectionEntry" targetId="271a-36ae-ce61-407f">
+      <categoryLinks>
+        <categoryLink targetId="1f54-38c2-c881-c9a3" id="26d9-5f69-b6ee-b558" primary="true" name="Veteran"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="For the Legion!" hidden="false" id="5c9c-a476-6ab4-f096" type="selectionEntry" targetId="32b5-f4d9-1e3f-217d">
+      <categoryLinks>
+        <categoryLink targetId="85d2-02fa-c4cc-e387" id="dbf1-4962-2eaa-6a67" primary="true" name="Faction Special Rules"/>
+      </categoryLinks>
+    </entryLink>
+  </entryLinks>
+</catalogue>
