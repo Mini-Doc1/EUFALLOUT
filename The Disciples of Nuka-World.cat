@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue library="false" id="ccb8-e399-b748-72e2" name="The Disciples of Nuka-World" gameSystemId="sys-2c79-1aec-afe9-9dc7" gameSystemRevision="7" revision="1" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <sharedSelectionEntries>
+    <selectionEntry type="upgrade" import="true" name="New Entry" hidden="false" id="1d5d-3426-6e97-2e9d"/>
+  </sharedSelectionEntries>
+</catalogue>

@@ -1,0 +1,761 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue library="false" id="33cb-9268-2221-b415" name="The Operators of Nuka-World" gameSystemId="sys-2c79-1aec-afe9-9dc7" gameSystemRevision="10" revision="3" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <sharedRules>
+    <rule name="Profit-Driven Raiders" id="2d5a-3336-dbf0-58ab" hidden="false">
+      <description>At the start of each round, assign a &quot;Profit&quot; Marker on an enemy model or objective. At the end of the round, if that Enemy model has been killed or you hold that objective, choose a benefit from the list below:
+•Until end of the next round, all friendly models that perform a ranged attack action may re-roll one failed &quot;To-hit&quot; and &quot;to-Wound&quot; result.
+•All Friendly Models have the Moving Fire(2) Keyword on their ranged weapons(if they did not already have it on one of their weapons)until end of the next round.
+•All Friendly Models may ignore the benefit of Light Cover until end of the next round.</description>
+    </rule>
+  </sharedRules>
+  <sharedSelectionEntries>
+    <selectionEntry type="unit" import="true" name="Operator Scavver" hidden="false" id="3919-73c6-e6ba-a8be">
+      <profiles>
+        <profile name="Operator Scavver" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="8f0d-0014-0b8b-7bb6">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">4</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">5</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">5</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">4</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">4</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="points" value="12"/>
+      </costs>
+      <entryLinks>
+        <entryLink import="true" name="Operator Armored Suit/Skirt" hidden="false" id="d33f-e504-d78e-a7bd" type="selectionEntry" targetId="906d-44a8-6a26-c8ec"/>
+        <entryLink import="true" name="Operator Grunt Perks" hidden="false" id="1dc1-674a-8604-fe16" type="selectionEntryGroup" targetId="8d9f-81bf-8291-4a0f">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="be05-dc87-e23d-cd28"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Operator Scavver Ranged Weapons" id="e789-9a67-cb4b-d913" hidden="false" collapsible="true">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1183-f602-019e-8187"/>
+          </constraints>
+          <entryLinks>
+            <entryLink import="true" name="Combat Rifle" hidden="false" id="80e4-2abe-a523-f3ed" type="selectionEntry" targetId="79db-f9cc-fbff-2cf1" sortIndex="3"/>
+            <entryLink import="true" name="Handmade Rifle" hidden="false" id="0d8b-6550-c17b-b633" type="selectionEntry" targetId="448e-9c8f-52ff-37e6" sortIndex="4"/>
+            <entryLink import="true" name="10mm Pistol" hidden="false" id="615b-559a-2df9-c2fb" type="selectionEntry" targetId="a086-c584-6f9c-d7e8" sortIndex="2"/>
+            <entryLink import="true" name="9mm Pistol" hidden="false" id="cdb8-3f95-8c79-7cb4" type="selectionEntry" targetId="2228-ff8e-bb2f-ed44" sortIndex="1"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Operator Scavver Melee Weapons" id="72e6-462f-107a-9850" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Combat Knife/Dagger" hidden="false" id="a75e-f423-7191-d293" type="selectionEntry" targetId="0a74-aff3-6e02-ace2" sortIndex="2"/>
+            <entryLink import="true" name="Machete" hidden="false" id="c91d-adcd-6881-a13f" type="selectionEntry" targetId="3023-f14b-4935-417f" sortIndex="1"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b890-40be-3398-d022"/>
+          </constraints>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Operator Marksman" hidden="false" id="5121-06fa-13a8-b101">
+      <profiles>
+        <profile name="Operator Marksman" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="f23d-28a2-73ef-16c6">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">6</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">8</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">7</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">7</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">7</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Operator Marksman Ranged Weapons" id="9af1-dc4c-a617-3333" hidden="false" collapsible="true" sortIndex="3">
+          <entryLinks>
+            <entryLink import="true" name="Syringer" hidden="false" id="f66d-ee79-bb47-86ec" type="selectionEntry" targetId="9ac0-3571-6ea5-45e1" sortIndex="3"/>
+            <entryLink import="true" name="Handmade Rifle" hidden="false" id="f8dd-6e88-fc1c-e4ab" type="selectionEntry" targetId="448e-9c8f-52ff-37e6" sortIndex="2"/>
+            <entryLink import="true" name="Sniper Rifle" hidden="false" id="ce95-ebb6-501c-bb25" type="selectionEntry" targetId="d898-ced9-0391-9a17" sortIndex="4"/>
+            <entryLink import="true" name="Hunting Rifle" hidden="false" id="d43b-894c-44f8-7ae6" type="selectionEntry" targetId="91e4-900f-581d-fc72" sortIndex="1"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="46b0-cbeb-c302-ba56"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Operator Marksman Melee Weapons" id="b1ec-1474-d92a-e486" hidden="false" collapsible="true" sortIndex="2">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2c79-c75d-860f-5d1a"/>
+          </constraints>
+          <entryLinks>
+            <entryLink import="true" name="Combat Knife/Dagger" hidden="false" id="9a7d-0f57-acd9-c7ee" type="selectionEntry" targetId="0a74-aff3-6e02-ace2" sortIndex="3"/>
+            <entryLink import="true" name="Baseball Bat" hidden="false" id="d835-64fb-3330-0028" type="selectionEntry" targetId="7d45-2a0b-4d5a-a251" sortIndex="2"/>
+            <entryLink import="true" name="Machete" hidden="false" id="13a2-2d6b-0c61-8a68" type="selectionEntry" targetId="3023-f14b-4935-417f" sortIndex="1"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink import="true" name="Operator Veteran Perks" hidden="false" id="265e-63c8-fa93-8637" type="selectionEntryGroup" targetId="a98e-32eb-5079-97e9" sortIndex="4">
+          <constraints>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="7f07-6d15-ff14-89e6"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Operator Medium Armor" hidden="false" id="8cce-2c88-d419-af52" type="selectionEntry" targetId="790f-bb31-63cb-1f02" sortIndex="1"/>
+      </entryLinks>
+      <costs>
+        <cost name="Pts" typeId="points" value="20"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Operator Top-Man" hidden="false" id="de69-235d-d908-4141">
+      <profiles>
+        <profile name="Operator Top-Man" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="d515-17aa-f0ad-960b">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">6</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">8</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">8</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">8</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">8</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Operator Top-Man Ranged Weapons" id="0444-c5ad-cc0b-ecc0" hidden="false" collapsible="true" sortIndex="3">
+          <entryLinks>
+            <entryLink import="true" name="Plasma Pistol" hidden="false" id="ea84-6f55-ee25-1faa" type="selectionEntry" targetId="c9c6-22c7-0319-64fc" sortIndex="7"/>
+            <entryLink import="true" name="Combat Rifle" hidden="false" id="6937-0f7c-7c91-75d7" type="selectionEntry" targetId="79db-f9cc-fbff-2cf1" sortIndex="5"/>
+            <entryLink import="true" name="Combat Shotgun" hidden="false" id="b45b-a91d-7b08-23f4" type="selectionEntry" targetId="efb9-5e29-406f-4c7a" sortIndex="6"/>
+            <entryLink import="true" name="Handmade Rifle" hidden="false" id="b816-c52e-e890-27c9" type="selectionEntry" targetId="448e-9c8f-52ff-37e6" sortIndex="12"/>
+            <entryLink import="true" name="10mm Pistol" hidden="false" id="d124-8299-ada0-857a" type="selectionEntry" targetId="a086-c584-6f9c-d7e8" sortIndex="4"/>
+            <entryLink import="true" name="10mm Submachine Gun" hidden="false" id="3876-585e-8b03-d622" type="selectionEntry" targetId="d553-14ec-1fc6-87d6" sortIndex="9"/>
+            <entryLink import="true" name="Sniper Rifle" hidden="false" id="387f-192b-3160-43a4" type="selectionEntry" targetId="d898-ced9-0391-9a17" sortIndex="13"/>
+            <entryLink import="true" name="Syringer" hidden="false" id="b75b-9af3-373d-d173" type="selectionEntry" targetId="9ac0-3571-6ea5-45e1" sortIndex="10"/>
+            <entryLink import="true" name="44 Magnum Revolver" hidden="false" id="d25a-72ba-04c7-d689" type="selectionEntry" targetId="21dd-eeaa-817d-9cc4" sortIndex="2"/>
+            <entryLink import="true" name="357 Magnum Revolver" hidden="false" id="ed23-0c87-8006-9e38" type="selectionEntry" targetId="5944-21c0-033a-e3c7" sortIndex="1"/>
+            <entryLink import="true" name="9mm Pistol" hidden="false" id="7367-3e28-ca84-d61a" type="selectionEntry" targetId="2228-ff8e-bb2f-ed44" sortIndex="3"/>
+            <entryLink import="true" name="Marksman Carbine" hidden="false" id="49a1-a456-6fe7-a215" type="selectionEntry" targetId="6ce8-f9c1-7719-799d" sortIndex="11"/>
+            <entryLink import="true" name="Hunting Rifle" hidden="false" id="f7d9-6af3-2694-3b8f" type="selectionEntry" targetId="91e4-900f-581d-fc72" sortIndex="8"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="03ea-5cf7-7859-29d6"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Operator Top-Man Melee Weapons" id="6c46-54ed-a7c6-4f1d" hidden="false" collapsible="true" sortIndex="2">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="dffa-ce49-148d-4595"/>
+          </constraints>
+          <entryLinks>
+            <entryLink import="true" name="Shishkebab" hidden="false" id="efba-b12c-e128-ba43" type="selectionEntry" targetId="256a-b098-8595-c98a"/>
+            <entryLink import="true" name="Combat Knife/Dagger" hidden="false" id="e250-713f-f06e-47d4" type="selectionEntry" targetId="0a74-aff3-6e02-ace2"/>
+            <entryLink import="true" name="Baseball Bat" hidden="false" id="ce3c-6721-7d27-c2e1" type="selectionEntry" targetId="7d45-2a0b-4d5a-a251"/>
+            <entryLink import="true" name="Machete" hidden="false" id="5fc1-10a2-7cf1-9d1e" type="selectionEntry" targetId="3023-f14b-4935-417f"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Operator Top-Man Items" id="2f06-1924-2ed2-3481" hidden="false" collapsible="true" sortIndex="4">
+          <constraints>
+            <constraint type="max" value="4" field="selections" scope="parent" shared="true" id="7332-684d-b92d-eda3"/>
+          </constraints>
+          <entryLinks>
+            <entryLink import="true" name="Chem:Steady" hidden="false" id="ae06-4a22-b280-bdfe" type="selectionEntry" targetId="a5ef-3bef-e39d-1eef" sortIndex="7"/>
+            <entryLink import="true" name="Chem:Stimpak" hidden="false" id="8f36-3ea9-1c4a-f89f" type="selectionEntry" targetId="206d-55ff-d5eb-a0a9" sortIndex="5"/>
+            <entryLink import="true" name="Chem:Alcohol" hidden="false" id="1784-a983-e44d-bd9f" type="selectionEntry" targetId="79e6-6252-afee-2a47" sortIndex="1"/>
+            <entryLink import="true" name="Chem:Rad-Away" hidden="false" id="457b-7e52-e801-95bb" type="selectionEntry" targetId="bbff-32ec-3b92-1989" sortIndex="4"/>
+            <entryLink import="true" name="Frag Grenade" hidden="false" id="792e-1504-723c-a0b4" type="selectionEntry" targetId="0585-76e8-7514-5bc9" sortIndex="2"/>
+            <entryLink import="true" name="Plasma Grenade" hidden="false" id="4af0-6732-6f32-3ff6" type="selectionEntry" targetId="6800-eb8d-ea50-be04" sortIndex="6"/>
+            <entryLink import="true" name="Chem:Focus" hidden="false" id="ae58-02fd-b1d7-2468" type="selectionEntry" targetId="e7ce-d488-20c0-183d" sortIndex="3"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink import="true" name="Operator Leader Perks" hidden="false" id="de46-7c37-eb31-ec6d" type="selectionEntryGroup" targetId="3b47-2a2e-7917-ff4a" sortIndex="5">
+          <constraints>
+            <constraint type="max" value="4" field="selections" scope="parent" shared="true" id="1a8c-d939-dd1d-306d"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Operator Heavy Armor" hidden="false" id="a005-4a9e-179f-b232" type="selectionEntry" targetId="3d1c-b3f3-6437-22d4" sortIndex="1">
+          <costs>
+            <cost name="Pts" typeId="points" value="0"/>
+          </costs>
+        </entryLink>
+      </entryLinks>
+      <costs>
+        <cost name="Pts" typeId="points" value="33"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Operator Grenadier" hidden="false" id="26d3-7f20-4ab9-7da3">
+      <costs>
+        <cost name="Pts" typeId="points" value="23"/>
+      </costs>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Operator Grenadier Items" id="6e38-21fa-2321-790e" hidden="false" collapsible="true">
+          <constraints>
+            <constraint type="max" value="6" field="selections" scope="parent" shared="true" id="62b4-946a-9265-7fb4"/>
+          </constraints>
+          <entryLinks>
+            <entryLink import="true" name="Frag Grenade" hidden="false" id="7be9-5cd9-7784-7a7b" type="selectionEntry" targetId="0585-76e8-7514-5bc9" sortIndex="2"/>
+            <entryLink import="true" name="Plasma Grenade" hidden="false" id="8c80-6bcb-6641-0f1c" type="selectionEntry" targetId="6800-eb8d-ea50-be04" sortIndex="5"/>
+            <entryLink import="true" name="Molotov Cocktail" hidden="false" id="215d-2210-c593-2bbb" type="selectionEntry" targetId="fc62-3c2c-81d0-e5f5" sortIndex="4"/>
+            <entryLink import="true" name="Dynamite" hidden="false" id="debc-8903-c389-c3c0" type="selectionEntry" targetId="7243-47eb-2823-470a" sortIndex="1"/>
+            <entryLink import="true" name="Flame-Burst Mine" hidden="false" id="521f-81da-4926-07bb" type="selectionEntry" targetId="20f3-92e1-9025-072a" sortIndex="6"/>
+            <entryLink import="true" name="Fragment Mine" hidden="false" id="400a-c39c-3b30-f298" type="selectionEntry" targetId="e573-c498-08f2-7148" sortIndex="3"/>
+            <entryLink import="true" name="Plasma Mine" hidden="false" id="1930-94ad-33a5-a8e0" type="selectionEntry" targetId="a9d1-b6c5-a295-d0fb" sortIndex="7"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Operator Grenadier Ranged Weapons" id="c2d1-35f4-ea4e-e918" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Handmade Rifle" hidden="false" id="13b9-3068-797f-4872" type="selectionEntry" targetId="448e-9c8f-52ff-37e6" sortIndex="8"/>
+            <entryLink import="true" name="9mm Pistol" hidden="false" id="fd60-5f9d-a636-8f97" type="selectionEntry" targetId="2228-ff8e-bb2f-ed44" sortIndex="1"/>
+            <entryLink import="true" name="10mm Pistol" hidden="false" id="305f-cb24-2262-9de2" type="selectionEntry" targetId="a086-c584-6f9c-d7e8" sortIndex="3"/>
+            <entryLink import="true" name="Combat Rifle" hidden="false" id="2f1f-5916-9829-4832" type="selectionEntry" targetId="79db-f9cc-fbff-2cf1" sortIndex="5"/>
+            <entryLink import="true" name="Combat Shotgun" hidden="false" id="9f46-bb4a-283b-c057" type="selectionEntry" targetId="efb9-5e29-406f-4c7a" sortIndex="6"/>
+            <entryLink import="true" name="Plasma Pistol" hidden="false" id="f5b4-6fa5-2a38-4c0e" type="selectionEntry" targetId="c9c6-22c7-0319-64fc" sortIndex="7"/>
+            <entryLink import="true" name="Caravan Shotgun" hidden="false" id="b9c5-6062-9c49-41f1" type="selectionEntry" targetId="be66-eaff-1c55-47a3" sortIndex="2"/>
+            <entryLink import="true" name="Assault Carbine" hidden="false" id="42d3-d781-d435-41f3" type="selectionEntry" targetId="f688-1086-d43b-685f" sortIndex="4"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d0ae-193a-cf84-fb84"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Operator Grenadier Melee Weapons" id="436e-4a0f-b084-ce9c" hidden="false" collapsible="true">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a415-03ba-d9ea-d2a1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink import="true" name="Combat Knife/Dagger" hidden="false" id="89e1-3d31-3fff-1578" type="selectionEntry" targetId="0a74-aff3-6e02-ace2"/>
+            <entryLink import="true" name="Baseball Bat" hidden="false" id="3d26-0b67-3dc0-b87a" type="selectionEntry" targetId="7d45-2a0b-4d5a-a251"/>
+            <entryLink import="true" name="Machete" hidden="false" id="a00e-b33f-460e-46be" type="selectionEntry" targetId="3023-f14b-4935-417f"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink import="true" name="Operator Medium Armor" hidden="false" id="7cd0-9cbe-abf7-6aef" type="selectionEntry" targetId="790f-bb31-63cb-1f02"/>
+      </entryLinks>
+      <profiles>
+        <profile name="Operator Grenadier" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="120a-f7d6-5ff4-91a8">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">5</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">7</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">6</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">5</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">5</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Operator Veteran" hidden="false" id="4b41-37c1-a53e-abb7">
+      <costs>
+        <cost name="Pts" typeId="points" value="16"/>
+      </costs>
+      <entryLinks>
+        <entryLink import="true" name="Operator Medium Armor" hidden="false" id="deac-7467-05a9-90a9" type="selectionEntry" targetId="790f-bb31-63cb-1f02"/>
+        <entryLink import="true" name="Operator Veteran Perks" hidden="false" id="66cf-134b-9037-f65a" type="selectionEntryGroup" targetId="a98e-32eb-5079-97e9">
+          <constraints>
+            <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="df04-0ca3-e530-f3bb"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Operator Veteran Ranged Weapons" id="b70d-65c8-df46-f883" hidden="false">
+          <entryLinks>
+            <entryLink import="true" name="Sniper Rifle" hidden="false" id="9756-b2b8-bf71-d21d" type="selectionEntry" targetId="d898-ced9-0391-9a17" sortIndex="8"/>
+            <entryLink import="true" name="Handmade Rifle" hidden="false" id="d139-0559-a948-8c64" type="selectionEntry" targetId="448e-9c8f-52ff-37e6" sortIndex="6"/>
+            <entryLink import="true" name="9mm Pistol" hidden="false" id="31e7-4d88-2481-381f" type="selectionEntry" targetId="2228-ff8e-bb2f-ed44" sortIndex="1"/>
+            <entryLink import="true" name="10mm Pistol" hidden="false" id="dff3-a8ef-f063-df2d" type="selectionEntry" targetId="a086-c584-6f9c-d7e8" sortIndex="2"/>
+            <entryLink import="true" name="Combat Rifle" hidden="false" id="7eb6-78ae-0d23-60df" type="selectionEntry" targetId="79db-f9cc-fbff-2cf1" sortIndex="3"/>
+            <entryLink import="true" name="Combat Shotgun" hidden="false" id="78c5-8b0f-4c44-956e" type="selectionEntry" targetId="efb9-5e29-406f-4c7a" sortIndex="4"/>
+            <entryLink import="true" name="Marksman Carbine" hidden="false" id="a1e9-515c-a907-f4c2" type="selectionEntry" targetId="6ce8-f9c1-7719-799d" sortIndex="7"/>
+            <entryLink import="true" name="Plasma Pistol" hidden="false" id="b3a3-1990-2453-b4c3" type="selectionEntry" targetId="c9c6-22c7-0319-64fc" sortIndex="5"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d95d-d03a-4265-bac7"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Operator Veteran" id="8063-8032-df68-0ee7" hidden="false">
+          <entryLinks>
+            <entryLink import="true" name="Chem:Psycho" hidden="false" id="f399-eee0-2d73-b014" type="selectionEntry" targetId="a02e-0af5-fa33-487a"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <profiles>
+        <profile name="Operator Veteran" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="2ab3-81d3-ef07-7148">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">5</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">7</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">6</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">5</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">5</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Operator Infilitrator" hidden="false" id="5b48-adbc-fa96-56b3">
+      <rules>
+        <rule name="Infilitrator" id="e161-f295-e713-1597" hidden="false">
+          <description>A Model with this special rule may deploy up to half of the board&apos;s total length as long as they are out of line of sight of Enemy Models.</description>
+        </rule>
+      </rules>
+      <entryLinks>
+        <entryLink import="true" name="Operator Armored Suit/Skirt" hidden="false" id="3435-8635-dd1a-f9a2" type="selectionEntry" targetId="906d-44a8-6a26-c8ec"/>
+        <entryLink import="true" name="Operator Grunt Perks" hidden="false" id="55b5-ba86-36db-b032" type="selectionEntryGroup" targetId="8d9f-81bf-8291-4a0f">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a5c8-fb1f-0a64-1b97"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Operator Scavver Melee Weapons" id="4f9b-e7a2-c040-0335" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Combat Knife/Dagger" hidden="false" id="85a0-178e-9368-648b" type="selectionEntry" targetId="0a74-aff3-6e02-ace2" sortIndex="2"/>
+            <entryLink import="true" name="Machete" hidden="false" id="27b1-c030-2b5a-b454" type="selectionEntry" targetId="3023-f14b-4935-417f" sortIndex="1"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5391-c2ed-66d1-0f8a"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Operator Scavver Ranged Weapons" id="9153-fb8d-9546-0b70" hidden="false" collapsible="true">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="05f1-170d-a5c8-002e"/>
+          </constraints>
+          <entryLinks>
+            <entryLink import="true" name="Combat Rifle" hidden="false" id="9198-4470-c22d-959d" type="selectionEntry" targetId="79db-f9cc-fbff-2cf1" sortIndex="5"/>
+            <entryLink import="true" name="Combat Shotgun" hidden="false" id="f0ed-baa8-8884-3127" type="selectionEntry" targetId="efb9-5e29-406f-4c7a" sortIndex="6"/>
+            <entryLink import="true" name="Handmade Rifle" hidden="false" id="82f2-ed41-de92-4476" type="selectionEntry" targetId="448e-9c8f-52ff-37e6" sortIndex="7"/>
+            <entryLink import="true" name="10mm Pistol" hidden="false" id="2707-3072-d7ab-f6e8" type="selectionEntry" targetId="a086-c584-6f9c-d7e8" sortIndex="4"/>
+            <entryLink import="true" name="9mm Pistol" hidden="false" id="50a3-99af-fed1-5dc9" type="selectionEntry" targetId="2228-ff8e-bb2f-ed44" sortIndex="2"/>
+            <entryLink import="true" name="Caravan Shotgun" hidden="false" id="1ea4-4271-b344-594a" type="selectionEntry" targetId="be66-eaff-1c55-47a3" sortIndex="3"/>
+            <entryLink import="true" name="Single Shotgun" hidden="false" id="6599-e72e-5ce2-7af0" type="selectionEntry" targetId="3377-e2c2-066a-186c" sortIndex="1"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <profiles>
+        <profile name="Operator Infilitrator" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="717b-e8e5-a3f4-ff2a">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">5</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">5</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">5</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">4</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">4</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="points" value="14"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Operator Annihilator " hidden="false" id="5258-61b1-47df-265e">
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Operator Annihilator Ranged Weapons" id="afc9-513a-07db-1737" hidden="false">
+          <entryLinks>
+            <entryLink import="true" name="Rocket Launcher" hidden="false" id="1f0b-0d93-41bc-295d" type="selectionEntry" targetId="3b3c-9d84-93d1-1a40"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3805-7b23-8194-8da8"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Operator Annihilator Melee Weapons" id="8006-3541-8a93-5197" hidden="false" collapsible="true">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a2a4-c118-ee17-eb30"/>
+          </constraints>
+          <entryLinks>
+            <entryLink import="true" name="Combat Knife/Dagger" hidden="false" id="1ceb-23fa-ac97-bcd4" type="selectionEntry" targetId="0a74-aff3-6e02-ace2"/>
+            <entryLink import="true" name="Baseball Bat" hidden="false" id="a1d4-372c-31db-8157" type="selectionEntry" targetId="7d45-2a0b-4d5a-a251"/>
+            <entryLink import="true" name="Machete" hidden="false" id="889e-a9c7-7f88-de32" type="selectionEntry" targetId="3023-f14b-4935-417f"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="Pts" typeId="points" value="23"/>
+      </costs>
+      <entryLinks>
+        <entryLink import="true" name="Operator Medium Armor" hidden="false" id="eaaf-57d6-6ab3-54d6" type="selectionEntry" targetId="790f-bb31-63cb-1f02"/>
+      </entryLinks>
+      <profiles>
+        <profile name="Operator Annihilator" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="e0da-ad39-26ee-a079">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">6</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">8</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">7</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">7</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">7</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Operator Plinker" hidden="false" id="6f50-ae3b-2bbe-1fbb">
+      <profiles>
+        <profile name="Operator Plinker" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="e01a-98d4-7011-5bff">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">4</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">6</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">5</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">4</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">4</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Operator Armored Suit/Skirt" hidden="false" id="01b0-4414-30f0-b34b" type="selectionEntry" targetId="906d-44a8-6a26-c8ec"/>
+        <entryLink import="true" name="Operator Grunt Perks" hidden="false" id="e839-12f6-fc9d-7165" type="selectionEntryGroup" targetId="8d9f-81bf-8291-4a0f">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="33f9-b0ab-46ea-8366"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Operator Scavver Melee Weapons" id="2725-6b5a-c693-d47d" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Combat Knife/Dagger" hidden="false" id="a111-8bce-926a-9ce1" type="selectionEntry" targetId="0a74-aff3-6e02-ace2" sortIndex="2"/>
+            <entryLink import="true" name="Machete" hidden="false" id="143b-a8fd-bf26-5c7d" type="selectionEntry" targetId="3023-f14b-4935-417f" sortIndex="1"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="af57-bf76-6df0-9afe"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Operator Scavver Ranged Weapons" id="4b64-ac30-1dd9-8f17" hidden="false" collapsible="true">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="75dc-b58a-97fb-a59b"/>
+          </constraints>
+          <entryLinks>
+            <entryLink import="true" name="Combat Rifle" hidden="false" id="231e-f2e3-a312-fa49" type="selectionEntry" targetId="79db-f9cc-fbff-2cf1" sortIndex="3"/>
+            <entryLink import="true" name="Combat Shotgun" hidden="false" id="6364-b718-fbd7-6485" type="selectionEntry" targetId="efb9-5e29-406f-4c7a" sortIndex="4"/>
+            <entryLink import="true" name="Handmade Rifle" hidden="false" id="093e-4de8-166e-e1bc" type="selectionEntry" targetId="448e-9c8f-52ff-37e6" sortIndex="5"/>
+            <entryLink import="true" name="10mm Pistol" hidden="false" id="caf8-66af-d33f-6181" type="selectionEntry" targetId="a086-c584-6f9c-d7e8" sortIndex="2"/>
+            <entryLink import="true" name="9mm Pistol" hidden="false" id="c205-fba7-e5b0-c636" type="selectionEntry" targetId="2228-ff8e-bb2f-ed44" sortIndex="1"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="Pts" typeId="points" value="13"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Profit-Driven Raiders" hidden="false" id="d406-f498-17b7-2f7a">
+      <infoLinks>
+        <infoLink name="Profit-Driven Raiders" id="8dc7-af75-e5c4-11ec" hidden="false" type="rule" targetId="2d5a-3336-dbf0-58ab"/>
+      </infoLinks>
+      <constraints>
+        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="b232-761b-0d68-58fd-min"/>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b232-761b-0d68-58fd-max"/>
+      </constraints>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Operator Heavy Armor" hidden="false" id="3d1c-b3f3-6437-22d4">
+      <costs>
+        <cost name="Pts" typeId="points" value="6"/>
+      </costs>
+      <profiles>
+        <profile name="Operator Heavy Armor" typeId="0245-4aca-35ee-d167" typeName="Armor" hidden="false" id="5c09-7004-e58f-54f2">
+          <characteristics>
+            <characteristic name="Armor Resistance" typeId="fc78-9fd5-7c3b-beac">Ballistic(3)</characteristic>
+            <characteristic name="Armor Save" typeId="9c10-ac21-1cf0-920d">7+</characteristic>
+            <characteristic name="Armor Threshold" typeId="7c73-4716-cc08-1667">2</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <constraints>
+        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="519b-cc79-842e-d1aa-min"/>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="519b-cc79-842e-d1aa-max"/>
+      </constraints>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Operator Medium Armor" hidden="false" id="790f-bb31-63cb-1f02">
+      <costs>
+        <cost name="Pts" typeId="points" value="4"/>
+      </costs>
+      <constraints>
+        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7d28-20f1-6fc6-ecec-min"/>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7d28-20f1-6fc6-ecec-max"/>
+      </constraints>
+      <profiles>
+        <profile name="Operator Medium Armor" typeId="0245-4aca-35ee-d167" typeName="Armor" hidden="false" id="189b-7198-bdad-0ba2">
+          <characteristics>
+            <characteristic name="Armor Resistance" typeId="fc78-9fd5-7c3b-beac">Ballistic(2)</characteristic>
+            <characteristic name="Armor Save" typeId="9c10-ac21-1cf0-920d">8+</characteristic>
+            <characteristic name="Armor Threshold" typeId="7c73-4716-cc08-1667">2</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Operator Armored Suit/Skirt" hidden="false" id="906d-44a8-6a26-c8ec">
+      <constraints>
+        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6667-c4fe-8309-f36f-min"/>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6667-c4fe-8309-f36f-max"/>
+      </constraints>
+      <profiles>
+        <profile name="Operator Armored Suit/Skirt" typeId="0245-4aca-35ee-d167" typeName="Armor" hidden="false" id="b03a-01fa-a608-f7ec">
+          <characteristics>
+            <characteristic name="Armor Resistance" typeId="fc78-9fd5-7c3b-beac">Ballistic(1)</characteristic>
+            <characteristic name="Armor Save" typeId="9c10-ac21-1cf0-920d">8+</characteristic>
+            <characteristic name="Armor Threshold" typeId="7c73-4716-cc08-1667">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="points" value="2"/>
+      </costs>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <entryLinks>
+    <entryLink import="true" name="Operator Scavver" hidden="false" id="433b-c5ad-97a7-3198" type="selectionEntry" targetId="3919-73c6-e6ba-a8be">
+      <categoryLinks>
+        <categoryLink targetId="9563-6ca6-6881-0440" id="a3b9-81d6-683a-7ac9" primary="true" name="Grunt"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Operator Plinker" hidden="false" id="bb8e-161a-6c38-7383" type="selectionEntry" targetId="6f50-ae3b-2bbe-1fbb">
+      <categoryLinks>
+        <categoryLink targetId="9563-6ca6-6881-0440" id="fe32-a510-1b25-23b4" primary="true" name="Grunt"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Operator Marksman" hidden="false" id="f424-1593-f151-dc55" type="selectionEntry" targetId="5121-06fa-13a8-b101">
+      <categoryLinks>
+        <categoryLink targetId="766c-af84-bc3c-2a4f" id="0774-6fd0-f306-2137" primary="true" name="Champion"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Operator Annihilator " hidden="false" id="9060-6a0b-a4ec-944a" type="selectionEntry" targetId="5258-61b1-47df-265e">
+      <categoryLinks>
+        <categoryLink targetId="766c-af84-bc3c-2a4f" id="9dcd-5165-4c12-0c35" primary="true" name="Champion"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Operator Top-Man" hidden="false" id="ebe5-7c68-eef9-c4c0" type="selectionEntry" targetId="de69-235d-d908-4141">
+      <categoryLinks>
+        <categoryLink targetId="default-category" id="e83d-f108-606f-e825" primary="true" name="Leader"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Operator Infilitrator" hidden="false" id="ecd5-98fd-2885-f10f" type="selectionEntry" targetId="5b48-adbc-fa96-56b3">
+      <categoryLinks>
+        <categoryLink targetId="9563-6ca6-6881-0440" id="09b5-ac5a-068c-7457" primary="true" name="Grunt"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Profit-Driven Raiders" hidden="false" id="df9f-0fe9-39ca-f43b" type="selectionEntry" targetId="d406-f498-17b7-2f7a">
+      <categoryLinks>
+        <categoryLink targetId="85d2-02fa-c4cc-e387" id="d2f5-f3f7-623f-2298" primary="true" name="Faction Special Rules"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Operator Veteran" hidden="false" id="fa12-d81b-c1ee-0a1a" type="selectionEntry" targetId="4b41-37c1-a53e-abb7">
+      <categoryLinks>
+        <categoryLink targetId="1f54-38c2-c881-c9a3" id="c41f-8ede-3b2f-6a7a" primary="true" name="Veteran"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Operator Grenadier" hidden="false" id="90ab-a43b-02e6-6025" type="selectionEntry" targetId="26d3-7f20-4ab9-7da3">
+      <categoryLinks>
+        <categoryLink targetId="1f54-38c2-c881-c9a3" id="c4d1-d8e3-3c12-5c09" primary="true" name="Veteran"/>
+      </categoryLinks>
+    </entryLink>
+  </entryLinks>
+  <sharedSelectionEntryGroups>
+    <selectionEntryGroup name="Operator Leader Perks" id="3b47-2a2e-7917-ff4a" hidden="false" collapsible="true">
+      <entryLinks>
+        <entryLink import="true" name="Shotgun Surgeon" hidden="false" id="9da2-6580-b619-fc4e" type="selectionEntry" targetId="5aa0-8691-849d-677f" sortIndex="6">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Alertness" hidden="false" id="9a13-a7e7-c5bd-3ab8" type="selectionEntry" targetId="5129-0c17-1a5d-f9db" sortIndex="1"/>
+        <entryLink import="true" name="Sniper" hidden="false" id="0059-d8b7-fdfe-7db2" type="selectionEntry" targetId="ef8c-9e6f-2263-fd6c" sortIndex="14">
+          <costs>
+            <cost name="Pts" typeId="points" value="14"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Center of Mass" hidden="false" id="1564-acc8-1a0f-3df6" type="selectionEntry" targetId="a338-4159-aba2-c1cc" sortIndex="13">
+          <costs>
+            <cost name="Pts" typeId="points" value="12"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Commando" hidden="false" id="1f34-47c9-07d8-0945" type="selectionEntry" targetId="9db7-3058-8cfa-8785" sortIndex="3">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Concentrated Fire" hidden="false" id="9dcb-45fc-d910-99ce" type="selectionEntry" targetId="cf40-72df-2712-8cdd" sortIndex="7">
+          <costs>
+            <cost name="Pts" typeId="points" value="9"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Grunt" hidden="false" id="f359-9c2c-1b37-69fc" type="selectionEntry" targetId="8478-d9bc-adf9-a432" sortIndex="11">
+          <costs>
+            <cost name="Pts" typeId="points" value="11"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Intense Training" hidden="false" id="d183-65fc-2cd1-47c9" type="selectionEntry" targetId="ca48-ada7-8bb2-9d44" sortIndex="10">
+          <costs>
+            <cost name="Pts" typeId="points" value="10"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Action Boy" hidden="false" id="8f16-08a7-1721-efa2" type="selectionEntry" targetId="7bf0-33ba-8cde-399b" sortIndex="9">
+          <costs>
+            <cost name="Pts" typeId="points" value="10"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Gunslinger" hidden="false" id="7d8f-fb42-5cd0-c47c" type="selectionEntry" targetId="bc90-68f6-1dd5-2a86" sortIndex="5">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Living Anatomy" hidden="false" id="1dd7-3d29-4096-2e60" type="selectionEntry" targetId="8cfd-a585-7512-b062" sortIndex="8">
+          <costs>
+            <cost name="Pts" typeId="points" value="9"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Fast Metabolism" hidden="false" id="6c36-0f6e-b657-50b9" type="selectionEntry" targetId="fa1a-bd74-df33-2047" sortIndex="4">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Demolition Expert" hidden="false" id="8fef-b087-58e5-b7b0" type="selectionEntry" targetId="981f-7ba8-607a-155e" sortIndex="2">
+          <costs>
+            <cost name="Pts" typeId="points" value="7"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Run&apos;N&apos;Gun" hidden="false" id="6787-c690-dd91-00c2" type="selectionEntry" targetId="62a1-affc-556c-6c0b" sortIndex="12">
+          <costs>
+            <cost name="Pts" typeId="points" value="11"/>
+          </costs>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Operator Champion Perks" id="8d88-7fb0-352c-4c45" hidden="false" collapsible="true">
+      <entryLinks>
+        <entryLink import="true" name="Alertness" hidden="false" id="d783-1249-1a4a-50ff" type="selectionEntry" targetId="5129-0c17-1a5d-f9db" sortIndex="6"/>
+        <entryLink import="true" name="Demolition Expert" hidden="false" id="29fd-08e8-a9aa-a10c" type="selectionEntry" targetId="981f-7ba8-607a-155e" sortIndex="1">
+          <costs>
+            <cost name="Pts" typeId="points" value="7"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Commando" hidden="false" id="a80f-3584-9159-c3f1" type="selectionEntry" targetId="9db7-3058-8cfa-8785" sortIndex="2">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Fast Metabolism" hidden="false" id="a42f-bb87-dca8-4b3b" type="selectionEntry" targetId="fa1a-bd74-df33-2047" sortIndex="3">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Gunslinger" hidden="false" id="d614-b1a1-ff6c-e91d" type="selectionEntry" targetId="bc90-68f6-1dd5-2a86" sortIndex="4">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Shotgun Surgeon" hidden="false" id="7b08-49b4-6afb-86f6" type="selectionEntry" targetId="5aa0-8691-849d-677f" sortIndex="5">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Concentrated Fire" hidden="false" id="c663-2730-dfcb-b9d4" type="selectionEntry" targetId="cf40-72df-2712-8cdd" sortIndex="7">
+          <costs>
+            <cost name="Pts" typeId="points" value="9"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Living Anatomy" hidden="false" id="c234-b701-3bda-fd06" type="selectionEntry" targetId="8cfd-a585-7512-b062" sortIndex="8">
+          <costs>
+            <cost name="Pts" typeId="points" value="9"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Grunt" hidden="false" id="47e7-eeda-52f7-1621" type="selectionEntry" targetId="8478-d9bc-adf9-a432" sortIndex="9">
+          <costs>
+            <cost name="Pts" typeId="points" value="11"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Run&apos;N&apos;Gun" hidden="false" id="6e87-ccc7-a449-e110" type="selectionEntry" targetId="62a1-affc-556c-6c0b" sortIndex="10">
+          <costs>
+            <cost name="Pts" typeId="points" value="11"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Center of Mass" hidden="false" id="4cb6-ac07-b97b-488b" type="selectionEntry" targetId="a338-4159-aba2-c1cc" sortIndex="11">
+          <costs>
+            <cost name="Pts" typeId="points" value="12"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Sniper" hidden="false" id="7858-c371-29bf-d8c3" type="selectionEntry" targetId="ef8c-9e6f-2263-fd6c" sortIndex="13">
+          <costs>
+            <cost name="Pts" typeId="points" value="14"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Ferocious Loyalty" hidden="false" id="94e2-66d9-20fd-3998" type="selectionEntry" targetId="1bf9-b0af-d540-a337" sortIndex="12"/>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Operator Veteran Perks" id="a98e-32eb-5079-97e9" hidden="false" collapsible="true">
+      <entryLinks>
+        <entryLink import="true" name="Commando" hidden="false" id="431e-1d78-813f-57fb" type="selectionEntry" targetId="9db7-3058-8cfa-8785">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Gunslinger" hidden="false" id="9432-9f44-abe4-5986" type="selectionEntry" targetId="bc90-68f6-1dd5-2a86">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Shotgun Surgeon" hidden="false" id="8c81-e033-0df8-33a7" type="selectionEntry" targetId="5aa0-8691-849d-677f">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Alertness" hidden="false" id="2668-7d3f-cd4d-8e92" type="selectionEntry" targetId="5129-0c17-1a5d-f9db"/>
+        <entryLink import="true" name="Concentrated Fire" hidden="false" id="f19a-bb25-ced7-74e4" type="selectionEntry" targetId="cf40-72df-2712-8cdd">
+          <costs>
+            <cost name="Pts" typeId="points" value="9"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Living Anatomy" hidden="false" id="006d-e44e-1950-133d" type="selectionEntry" targetId="8cfd-a585-7512-b062">
+          <costs>
+            <cost name="Pts" typeId="points" value="9"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Grunt" hidden="false" id="08b4-76cd-1313-0625" type="selectionEntry" targetId="8478-d9bc-adf9-a432">
+          <costs>
+            <cost name="Pts" typeId="points" value="11"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Run&apos;N&apos;Gun" hidden="false" id="c841-5cf3-66d6-7e40" type="selectionEntry" targetId="62a1-affc-556c-6c0b">
+          <costs>
+            <cost name="Pts" typeId="points" value="11"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Center of Mass" hidden="false" id="7638-0a26-c965-c8df" type="selectionEntry" targetId="a338-4159-aba2-c1cc">
+          <costs>
+            <cost name="Pts" typeId="points" value="12"/>
+          </costs>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Operator Grunt Perks" id="8d9f-81bf-8291-4a0f" hidden="false" collapsible="true">
+      <entryLinks>
+        <entryLink import="true" name="Shotgun Surgeon" hidden="false" id="20a8-cc64-9fab-2ee8" type="selectionEntry" targetId="5aa0-8691-849d-677f">
+          <costs>
+            <cost name="Pts" typeId="points" value="8"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Alertness" hidden="false" id="06f3-680f-4313-0044" type="selectionEntry" targetId="5129-0c17-1a5d-f9db"/>
+        <entryLink import="true" name="Concentrated Fire" hidden="false" id="c79d-1c17-24da-90cb" type="selectionEntry" targetId="cf40-72df-2712-8cdd">
+          <costs>
+            <cost name="Pts" typeId="points" value="9"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Living Anatomy" hidden="false" id="1f8a-f214-3194-efe0" type="selectionEntry" targetId="8cfd-a585-7512-b062">
+          <costs>
+            <cost name="Pts" typeId="points" value="9"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Grunt" hidden="false" id="8e7c-4d8e-beef-92c0" type="selectionEntry" targetId="8478-d9bc-adf9-a432">
+          <costs>
+            <cost name="Pts" typeId="points" value="11"/>
+          </costs>
+        </entryLink>
+        <entryLink import="true" name="Run&apos;N&apos;Gun" hidden="false" id="04b9-02a9-8c53-ddd1" type="selectionEntry" targetId="62a1-affc-556c-6c0b">
+          <costs>
+            <cost name="Pts" typeId="points" value="11"/>
+          </costs>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+  </sharedSelectionEntryGroups>
+</catalogue>

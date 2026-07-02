@@ -1,0 +1,848 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue library="false" id="b0b7-3bbc-eeaa-c03f" name="The Pack of Nuka-World" gameSystemId="sys-2c79-1aec-afe9-9dc7" gameSystemRevision="8" revision="6" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <sharedRules>
+    <rule name="Reign of the Alpha!" id="507a-a2fe-620d-ba97" hidden="false">
+      <description>At the start of the round, if a &quot;Pack Alpha&quot; friendly model is alive, that model may take a charisma test on a d10, rolling equal or below to their charisma value. If they pass, choose one of the following benefits:
+•All Friendly Models perform a free movement action equal to their Agility value halved(Rounding up.)
+•All Friendly Models heal 1 Hitpoint.
+•All Friendly Models gain the benefit of Light Cover(+1 Armor Threshold) Even if they are not within cover.</description>
+    </rule>
+  </sharedRules>
+  <selectionEntries>
+    <selectionEntry type="upgrade" import="true" name="The Pack of Nuka-World" hidden="false" id="d0d7-eaab-eee2-3e81">
+      <categoryLinks>
+        <categoryLink targetId="85d2-02fa-c4cc-e387" id="ab22-e05b-5a9b-cb7d" primary="true" name="Faction Special Rules"/>
+      </categoryLinks>
+      <constraints>
+        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0909-bd5b-9a46-3b47"/>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="64a1-35ae-00bf-16f1"/>
+      </constraints>
+      <infoLinks>
+        <infoLink name="Reign of the Alpha!" id="fec4-4ef8-7ed0-e339" hidden="false" type="rule" targetId="507a-a2fe-620d-ba97"/>
+      </infoLinks>
+    </selectionEntry>
+  </selectionEntries>
+  <sharedSelectionEntries>
+    <selectionEntry type="unit" import="true" name="Pack Alpha" hidden="false" id="3914-25db-81c9-0c75">
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Pack Alpha Ranged Weapons" id="7d56-b80b-a049-f2c0" hidden="false" sortIndex="3" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Handmade Rifle" hidden="false" id="2d3e-4a9a-a10a-50ae" type="selectionEntry" targetId="448e-9c8f-52ff-37e6" sortIndex="10"/>
+            <entryLink import="true" name="44 Magnum Revolver" hidden="false" id="cc25-83f4-5e24-888d" type="selectionEntry" targetId="21dd-eeaa-817d-9cc4" sortIndex="2"/>
+            <entryLink import="true" name="357 Magnum Revolver" hidden="false" id="0d09-1102-a823-ddc3" type="selectionEntry" targetId="5944-21c0-033a-e3c7" sortIndex="1"/>
+            <entryLink import="true" name="10mm Pistol" hidden="false" id="36b4-a330-648a-347c" type="selectionEntry" targetId="a086-c584-6f9c-d7e8" sortIndex="5"/>
+            <entryLink import="true" name="Caravan Shotgun" hidden="false" id="66c5-a032-bf48-5f55" type="selectionEntry" targetId="be66-eaff-1c55-47a3" sortIndex="4"/>
+            <entryLink import="true" name="9mm Pistol" hidden="false" id="2875-1ee8-a650-f8d8" type="selectionEntry" targetId="2228-ff8e-bb2f-ed44" sortIndex="3"/>
+            <entryLink import="true" name="9mm Submachine Gun" hidden="false" id="2155-197c-812a-c2e3" type="selectionEntry" targetId="52d6-3f6c-df6c-7285" sortIndex="7"/>
+            <entryLink import="true" name="Sawed-Off Shotgun" hidden="false" id="f0e2-29ae-d315-de35" type="selectionEntry" targetId="34ce-7905-9c8a-b88d" sortIndex="6"/>
+            <entryLink import="true" name="Hunting Shotgun" hidden="false" id="1d48-c1fd-2f8f-ecb4" type="selectionEntry" targetId="5a16-b3c1-9c99-a09a" sortIndex="8"/>
+            <entryLink import="true" name="10mm Submachine Gun" hidden="false" id="0c7a-559d-1d3a-0a72" type="selectionEntry" targetId="d553-14ec-1fc6-87d6" sortIndex="9"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c71c-4360-1512-e634"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Pack Alpha Melee Weapons" id="2291-258d-a443-f6b2" hidden="false" sortIndex="2" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Machete" hidden="false" id="32a9-c294-f56f-89dc" type="selectionEntry" targetId="3023-f14b-4935-417f" sortIndex="1">
+              <costs>
+                <cost name="Pts" typeId="points" value="3"/>
+              </costs>
+            </entryLink>
+            <entryLink import="true" name="Ripper" hidden="false" id="3856-4d9b-37ea-49a3" type="selectionEntry" targetId="c584-e9c7-eaa4-21ab" sortIndex="4"/>
+            <entryLink import="true" name="Deathclaw Gauntlet" hidden="false" id="ffbe-c571-4d09-1e2f" type="selectionEntry" targetId="55c0-196f-a121-5e45" sortIndex="6"/>
+            <entryLink import="true" name="Baseball Bat" hidden="false" id="b56a-097d-0ece-7194" type="selectionEntry" targetId="7d45-2a0b-4d5a-a251" sortIndex="2"/>
+            <entryLink import="true" name="Sledgehammer" hidden="false" id="8f77-4731-a132-d311" type="selectionEntry" targetId="a9f1-a567-0b7e-43f7" sortIndex="3"/>
+            <entryLink import="true" name="Power Fist" hidden="false" id="ebe4-5870-145f-7aa2" type="selectionEntry" targetId="cf98-25d0-355f-f4b5" sortIndex="5"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="752d-3d8d-fc5e-2b82"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Pack Alpha Items" id="1bc7-a903-66d5-7156" hidden="false" sortIndex="4" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Frag Grenade" hidden="false" id="86db-dd27-f629-f7d9" type="selectionEntry" targetId="0585-76e8-7514-5bc9" sortIndex="4"/>
+            <entryLink import="true" name="Plasma Grenade" hidden="false" id="030f-2e91-7c4a-a452" type="selectionEntry" targetId="6800-eb8d-ea50-be04" sortIndex="9"/>
+            <entryLink import="true" name="Chem:Alcohol" hidden="false" id="f802-f6f1-b0e9-4546" type="selectionEntry" targetId="79e6-6252-afee-2a47" sortIndex="1"/>
+            <entryLink import="true" name="Chem:Buffout" hidden="false" id="5fbb-543c-4669-71d3" type="selectionEntry" targetId="5200-7057-eccb-d273" sortIndex="10"/>
+            <entryLink import="true" name="Chem:Jet" hidden="false" id="029a-8ee1-fb33-aaeb" type="selectionEntry" targetId="e916-a9fe-faa3-7d17" sortIndex="6"/>
+            <entryLink import="true" name="Chem:Mentats" hidden="false" id="1f1a-1ddd-7e34-6144" type="selectionEntry" targetId="47d7-296f-a104-63c1" sortIndex="7"/>
+            <entryLink import="true" name="Chem:Psycho" hidden="false" id="aa97-e7e2-0dc3-7e1e" type="selectionEntry" targetId="a02e-0af5-fa33-487a" sortIndex="3"/>
+            <entryLink import="true" name="Chem:Stimpak" hidden="false" id="9246-9cfc-497a-fc3a" type="selectionEntry" targetId="206d-55ff-d5eb-a0a9" sortIndex="8"/>
+            <entryLink import="true" name="Molotov Cocktail" hidden="false" id="6050-4b0b-4bd8-1e6e" type="selectionEntry" targetId="fc62-3c2c-81d0-e5f5" sortIndex="5">
+              <costs>
+                <cost name="Pts" typeId="points" value="7"/>
+              </costs>
+            </entryLink>
+            <entryLink import="true" name="Dynamite" hidden="false" id="dd9b-62b3-bafa-297d" type="selectionEntry" targetId="7243-47eb-2823-470a" sortIndex="2"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="4" field="selections" scope="parent" shared="true" id="c754-7c5e-55f7-e266"/>
+          </constraints>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="Pts" typeId="points" value="36"/>
+      </costs>
+      <selectionEntries>
+        <selectionEntry type="upgrade" import="true" name="Heavy Pack Armor" hidden="false" id="4c09-5962-aa53-5e68" sortIndex="1" collapsible="true">
+          <profiles>
+            <profile name="Heavy Pack Armor" typeId="0245-4aca-35ee-d167" typeName="Armor" hidden="false" id="2b34-cc82-8a59-f617">
+              <characteristics>
+                <characteristic name="Armor Resistance" typeId="fc78-9fd5-7c3b-beac">Ballistic(2), Melee(2)</characteristic>
+                <characteristic name="Armor Save" typeId="9c10-ac21-1cf0-920d">7+</characteristic>
+                <characteristic name="Armor Threshold" typeId="7c73-4716-cc08-1667">2</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="633c-e51c-4312-571c-min"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="633c-e51c-4312-571c-max"/>
+          </constraints>
+        </selectionEntry>
+      </selectionEntries>
+      <entryLinks>
+        <entryLink import="true" name="Pack Leader Perks" hidden="false" id="934c-39c9-dae8-472e" type="selectionEntryGroup" targetId="5fdb-7401-16b9-fae9" sortIndex="5">
+          <constraints>
+            <constraint type="max" value="4" field="selections" scope="parent" shared="true" id="cdc5-caa9-1409-e2a5"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <profiles>
+        <profile name="Pack Alpha" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="0420-1def-001d-9b7e">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">8</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">6</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">9</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">8</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">6</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">3</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Pack Scavver" hidden="false" id="b492-b75a-71e7-ae18">
+      <profiles>
+        <profile name="Pack Scavver" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="7dcd-9375-3744-626d">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">5</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">4</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">5</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">3</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">4</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="points" value="9"/>
+      </costs>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Pack Scavver Items" id="ef8d-a884-b6af-9b27" hidden="false" sortIndex="4" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Chem:Alcohol" hidden="false" id="1beb-7215-b7cd-9610" type="selectionEntry" targetId="79e6-6252-afee-2a47"/>
+            <entryLink import="true" name="Chem:Psycho" hidden="false" id="d56b-25ea-9979-b330" type="selectionEntry" targetId="a02e-0af5-fa33-487a"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3380-861f-4df9-dcd4"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Pack Scavver Ranged Weapons" id="8c79-9e3d-e1f7-3ecc" hidden="false" sortIndex="3" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="10mm Pistol" hidden="false" id="6aaa-84cf-8157-d6ef" type="selectionEntry" targetId="a086-c584-6f9c-d7e8"/>
+            <entryLink import="true" name="Sawed-Off Shotgun" hidden="false" id="7ce5-fe87-c636-d59f" type="selectionEntry" targetId="34ce-7905-9c8a-b88d"/>
+            <entryLink import="true" name="9mm Pistol" hidden="false" id="e2f6-c8ae-4760-0917" type="selectionEntry" targetId="2228-ff8e-bb2f-ed44"/>
+            <entryLink import="true" name="357 Magnum Revolver" hidden="false" id="0669-e4fa-e13d-7b28" type="selectionEntry" targetId="5944-21c0-033a-e3c7"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bd77-d1c8-71b2-313b"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Pack Scavver Melee Weapons" id="5614-0b92-2af9-4272" hidden="false" sortIndex="2" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Combat Knife/Dagger" hidden="false" id="6d72-599d-5223-8b35" type="selectionEntry" targetId="0a74-aff3-6e02-ace2"/>
+            <entryLink import="true" name="Baseball Bat" hidden="false" id="f5bd-81e0-9fea-2101" type="selectionEntry" targetId="7d45-2a0b-4d5a-a251"/>
+            <entryLink import="true" name="Machete" hidden="false" id="1ec2-f85e-bf17-dad2" type="selectionEntry" targetId="3023-f14b-4935-417f"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="04c8-cf84-4162-c62a"/>
+          </constraints>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink import="true" name="Light Pack Armor" hidden="false" id="4a4c-0967-e624-6a9e" type="selectionEntry" targetId="09c8-d5e0-e7b4-9c2a" sortIndex="1"/>
+        <entryLink import="true" name="Pack Grunt Perks" hidden="false" id="e3d7-86f8-f2f5-9291" type="selectionEntryGroup" targetId="9a4f-66d8-7154-1467" sortIndex="5">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3f23-86b6-0feb-cefa"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Pack Psycho" hidden="false" id="87b7-8a6f-37f1-bc5c">
+      <costs>
+        <cost name="Pts" typeId="points" value="10"/>
+      </costs>
+      <profiles>
+        <profile name="Pack Psycho" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="3a09-e259-e1de-e472">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">6</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">4</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">5</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">3</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">4</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Pack Psycho Melee Weapons" id="7d41-46b4-187c-deae" hidden="false" collapsible="true" sortIndex="2">
+          <entryLinks>
+            <entryLink import="true" name="Baseball Bat" hidden="false" id="4444-0eed-2c84-bc67" type="selectionEntry" targetId="7d45-2a0b-4d5a-a251" sortIndex="2"/>
+            <entryLink import="true" name="Combat Knife/Dagger" hidden="false" id="49fb-e491-cfa4-2eae" type="selectionEntry" targetId="0a74-aff3-6e02-ace2" sortIndex="3"/>
+            <entryLink import="true" name="Sledgehammer" hidden="false" id="3c99-8573-4e63-763b" type="selectionEntry" targetId="a9f1-a567-0b7e-43f7" sortIndex="4"/>
+            <entryLink import="true" name="Machete" hidden="false" id="9e8d-d1ef-d4a2-319e" type="selectionEntry" targetId="3023-f14b-4935-417f" sortIndex="1"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1dad-085c-cfbb-0af8"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Pack Psycho Ranged Weapons" id="ca83-c7f5-8428-2f3a" hidden="false" collapsible="true" sortIndex="3">
+          <entryLinks>
+            <entryLink import="true" name="9mm Pistol" hidden="false" id="97ca-aa47-1555-480d" type="selectionEntry" targetId="2228-ff8e-bb2f-ed44" sortIndex="2"/>
+            <entryLink import="true" name="10mm Pistol" hidden="false" id="f4bf-59db-f5be-575c" type="selectionEntry" targetId="a086-c584-6f9c-d7e8" sortIndex="3"/>
+            <entryLink import="true" name="357 Magnum Revolver" hidden="false" id="f778-9441-b166-0b73" type="selectionEntry" targetId="5944-21c0-033a-e3c7" sortIndex="1"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ba87-ab91-e3e2-2e61"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Pack Psycho Items" id="3c7c-3be7-ba87-3956" hidden="false" sortIndex="4" collapsible="true">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a992-55c7-a53e-e35e"/>
+          </constraints>
+          <entryLinks>
+            <entryLink import="true" name="Chem:Buffout" hidden="false" id="cbae-a29e-bbef-6f4d" type="selectionEntry" targetId="5200-7057-eccb-d273" sortIndex="3"/>
+            <entryLink import="true" name="Chem:Psycho" hidden="false" id="fa32-d8ca-c836-1cac" type="selectionEntry" targetId="a02e-0af5-fa33-487a" sortIndex="2"/>
+            <entryLink import="true" name="Chem:Alcohol" hidden="false" id="81dc-1083-13cd-f3d7" type="selectionEntry" targetId="79e6-6252-afee-2a47" sortIndex="1"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink import="true" name="Light Pack Armor" hidden="false" id="69dc-47b3-4660-4591" type="selectionEntry" targetId="09c8-d5e0-e7b4-9c2a" sortIndex="1"/>
+        <entryLink import="true" name="Pack Grunt Perks" hidden="false" id="bf27-483b-8937-1902" type="selectionEntryGroup" targetId="9a4f-66d8-7154-1467" sortIndex="5">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="de90-c55a-e085-4f32"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Pack Veteran" hidden="false" id="12a1-67d6-2dd8-f3d7">
+      <costs>
+        <cost name="Pts" typeId="points" value="17"/>
+      </costs>
+      <profiles>
+        <profile name="Pack Veteran" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="fd42-deb0-c4fd-6574">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">6</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">6</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">6</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">6</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">4</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Medium Pack Armor" hidden="false" id="3448-74f8-1849-c2e5" type="selectionEntry" targetId="f5bd-16ee-d2ce-a721" sortIndex="1"/>
+        <entryLink import="true" name="Pack Veteran Perks" hidden="false" id="e39a-8b26-cc12-1430" type="selectionEntryGroup" targetId="6ba5-2f7c-7ce9-40aa" collapsible="true" sortIndex="5">
+          <constraints>
+            <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="542c-0c5c-8d76-9ecc"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Pack Veteran Ranged Weapons" id="a894-53fd-edfc-74d1" hidden="false" collapsible="true" sortIndex="3">
+          <entryLinks>
+            <entryLink import="true" name="Handmade Rifle" hidden="false" id="d5dd-029b-8763-a17a" type="selectionEntry" targetId="448e-9c8f-52ff-37e6"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3b40-6708-b087-7d32"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Pack Veteran Melee Weapons" id="7c96-33bb-d792-f249" hidden="false" collapsible="true" sortIndex="2">
+          <entryLinks>
+            <entryLink import="true" name="Combat Knife/Dagger" hidden="false" id="0bcb-3e9f-9434-b351" type="selectionEntry" targetId="0a74-aff3-6e02-ace2"/>
+            <entryLink import="true" name="Machete" hidden="false" id="82ac-3600-c285-f666" type="selectionEntry" targetId="3023-f14b-4935-417f"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4af2-266f-b507-551e"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Pack Veteran Items" id="4963-00f6-6593-92b2" hidden="false" collapsible="true" sortIndex="4">
+          <entryLinks>
+            <entryLink import="true" name="Dynamite" hidden="false" id="2a2e-6c4a-9be1-64f8" type="selectionEntry" targetId="7243-47eb-2823-470a"/>
+            <entryLink import="true" name="Chem:Psycho" hidden="false" id="0793-d98e-6e15-8aa9" type="selectionEntry" targetId="a02e-0af5-fa33-487a"/>
+            <entryLink import="true" name="Chem:Alcohol" hidden="false" id="142d-092c-4d1c-41fb" type="selectionEntry" targetId="79e6-6252-afee-2a47"/>
+            <entryLink import="true" name="Frag Grenade" hidden="false" id="73bd-b412-4348-5244" type="selectionEntry" targetId="0585-76e8-7514-5bc9"/>
+            <entryLink import="true" name="Chem:Buffout" hidden="false" id="3f18-96c6-16fa-8410" type="selectionEntry" targetId="5200-7057-eccb-d273"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="c016-70a2-5f8e-a5ef"/>
+          </constraints>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Pack Tormentor" hidden="false" id="ecee-a20b-173c-3ca5">
+      <costs>
+        <cost name="Pts" typeId="points" value="20"/>
+      </costs>
+      <categoryLinks>
+        <categoryLink targetId="1f54-38c2-c881-c9a3" id="ef2c-9ba4-d7e6-0c7d" primary="false" name="Veteran"/>
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Pack Tormentor Melee Weapons" id="d57e-258e-daa4-6fad" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Baseball Bat" hidden="false" id="eafc-aa52-0894-2a6d" type="selectionEntry" targetId="7d45-2a0b-4d5a-a251"/>
+            <entryLink import="true" name="Ripper" hidden="false" id="7ad1-7930-5163-8c77" type="selectionEntry" targetId="c584-e9c7-eaa4-21ab"/>
+            <entryLink import="true" name="Power Fist" hidden="false" id="92bd-857d-2151-0e77" type="selectionEntry" targetId="cf98-25d0-355f-f4b5"/>
+            <entryLink import="true" name="Sledgehammer" hidden="false" id="d83b-1540-5100-04b3" type="selectionEntry" targetId="a9f1-a567-0b7e-43f7"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d71c-4325-6824-49e2"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Pack Tormentor Ranged Weapons" id="c023-8f35-4194-65bc" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="10mm Pistol" hidden="false" id="d7b3-139d-db6c-db64" type="selectionEntry" targetId="a086-c584-6f9c-d7e8"/>
+            <entryLink import="true" name="10mm Submachine Gun" hidden="false" id="eacd-f591-cb48-e2bc" type="selectionEntry" targetId="d553-14ec-1fc6-87d6"/>
+            <entryLink import="true" name="9mm Pistol" hidden="false" id="bbf6-1fa7-fa91-d2de" type="selectionEntry" targetId="2228-ff8e-bb2f-ed44"/>
+            <entryLink import="true" name="9mm Submachine Gun" hidden="false" id="0ebf-1603-148b-58d0" type="selectionEntry" targetId="52d6-3f6c-df6c-7285"/>
+            <entryLink import="true" name="Sawed-Off Shotgun" hidden="false" id="1ddd-cc0a-ad59-16b0" type="selectionEntry" targetId="34ce-7905-9c8a-b88d"/>
+            <entryLink import="true" name="Caravan Shotgun" hidden="false" id="bbc1-6a72-0a41-c156" type="selectionEntry" targetId="be66-eaff-1c55-47a3"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9ac1-bbb6-f129-a976"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Pack Tormentor Items" id="e3c9-2b3a-5b2a-6504" hidden="false" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Chem:Alcohol" hidden="false" id="a6d2-0764-d5dc-2b66" type="selectionEntry" targetId="79e6-6252-afee-2a47" sortIndex="1"/>
+            <entryLink import="true" name="Chem:Buffout" hidden="false" id="7320-d09d-c570-b030" type="selectionEntry" targetId="5200-7057-eccb-d273" sortIndex="4"/>
+            <entryLink import="true" name="Chem:Jet" hidden="false" id="93a5-cb11-0925-597a" type="selectionEntry" targetId="e916-a9fe-faa3-7d17" sortIndex="3"/>
+            <entryLink import="true" name="Chem:Psycho" hidden="false" id="ace0-6ea2-1772-969d" type="selectionEntry" targetId="a02e-0af5-fa33-487a" sortIndex="2"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="7f36-c9cb-e18c-cc02"/>
+          </constraints>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <profiles>
+        <profile name="Pack Tormentor" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="3438-6a16-69c7-3c87">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">7</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">5</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">6</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">6</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">4</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Medium Pack Armor" hidden="false" id="8e52-f57f-05f7-6485" type="selectionEntry" targetId="f5bd-16ee-d2ce-a721"/>
+        <entryLink import="true" name="Pack Veteran Perks" hidden="false" id="280c-5f61-d8de-5688" type="selectionEntryGroup" targetId="6ba5-2f7c-7ce9-40aa" collapsible="true">
+          <constraints>
+            <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="251c-2dff-3d03-6f85"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Pack Ambusher" hidden="false" id="31d4-409c-8d64-1371">
+      <costs>
+        <cost name="Pts" typeId="points" value="12"/>
+      </costs>
+      <profiles>
+        <profile name="Pack Ambusher" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="3b37-cdcf-57f3-a4d5">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">5</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">5</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">5</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">3</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">4</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Pack Waster Ranged Weapons" id="872c-9631-4061-2656" hidden="false" sortIndex="3" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Caravan Shotgun" hidden="false" id="20b4-73f2-b7f3-d847" type="selectionEntry" targetId="be66-eaff-1c55-47a3" sortIndex="1"/>
+            <entryLink import="true" name="Sawed-Off Shotgun" hidden="false" id="e6be-8d16-b499-a20f" type="selectionEntry" targetId="34ce-7905-9c8a-b88d" sortIndex="3"/>
+            <entryLink import="true" name="10mm Pistol" hidden="false" id="91a3-d769-514b-4e43" type="selectionEntry" targetId="a086-c584-6f9c-d7e8" sortIndex="2"/>
+            <entryLink import="true" name="Hunting Rifle" hidden="false" id="1400-8e24-e57b-4a3e" type="selectionEntry" targetId="91e4-900f-581d-fc72" sortIndex="4"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="91be-0166-3320-cef8"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Pack Waster Melee Weapons" id="6cc5-ebd7-9cea-6d82" hidden="false" sortIndex="2" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Combat Knife/Dagger" hidden="false" id="0276-51de-5479-f137" type="selectionEntry" targetId="0a74-aff3-6e02-ace2" sortIndex="2"/>
+            <entryLink import="true" name="Baseball Bat" hidden="false" id="04ae-752c-8790-85b7" type="selectionEntry" targetId="7d45-2a0b-4d5a-a251" sortIndex="1"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9696-d89f-acac-f0e5"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Pack Ambusher Items" id="8358-fde3-07a2-032d" hidden="false" sortIndex="4" collapsible="true">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8016-7dc2-ec18-2624"/>
+          </constraints>
+          <entryLinks>
+            <entryLink import="true" name="Chem:Alcohol" hidden="false" id="7fb0-52ff-b12a-9849" type="selectionEntry" targetId="79e6-6252-afee-2a47" sortIndex="1"/>
+            <entryLink import="true" name="Dynamite" hidden="false" id="5fb3-1daf-e7e3-396c" type="selectionEntry" targetId="7243-47eb-2823-470a" sortIndex="2"/>
+            <entryLink import="true" name="Chem:Psycho" hidden="false" id="f67c-2972-46eb-ab1b" type="selectionEntry" targetId="a02e-0af5-fa33-487a" sortIndex="3"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <rules>
+        <rule name="Ambusher" id="0573-b052-893c-9ff6" hidden="false">
+          <description>A Model with this special rule may deploy up to half of the board&apos;s total length as long as they are out of line of sight of Enemy Models.</description>
+        </rule>
+      </rules>
+      <entryLinks>
+        <entryLink import="true" name="Light Pack Armor" hidden="false" id="1f4c-eaaf-b094-cd49" type="selectionEntry" targetId="09c8-d5e0-e7b4-9c2a" sortIndex="1"/>
+        <entryLink import="true" name="Pack Grunt Perks" hidden="false" id="3875-d30b-de99-0bb7" type="selectionEntryGroup" targetId="9a4f-66d8-7154-1467" sortIndex="5">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6c7f-6dce-106f-e9fd"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Pack Butcher" hidden="false" id="966a-130f-79a8-d3ed">
+      <costs>
+        <cost name="Pts" typeId="points" value="17"/>
+      </costs>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Pack Butcher Melee Weapons" id="8ec0-9b49-31de-046e" hidden="false" sortIndex="2" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Baseball Bat" hidden="false" id="4a8c-fe75-b27a-8474" type="selectionEntry" targetId="7d45-2a0b-4d5a-a251" sortIndex="1"/>
+            <entryLink import="true" name="Deathclaw Gauntlet" hidden="false" id="f335-717b-b592-37a4" type="selectionEntry" targetId="55c0-196f-a121-5e45" sortIndex="4"/>
+            <entryLink import="true" name="Power Fist" hidden="false" id="4d9c-a638-bfcd-5dfb" type="selectionEntry" targetId="cf98-25d0-355f-f4b5" sortIndex="3"/>
+            <entryLink import="true" name="Sledgehammer" hidden="false" id="b9ab-05b9-6172-dc71" type="selectionEntry" targetId="a9f1-a567-0b7e-43f7" sortIndex="2"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6482-fe31-0650-be9a"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Pack Butcher Ranged Weapons" id="f457-1ae4-0162-e223" hidden="false" sortIndex="3" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="9mm Pistol" hidden="false" id="60a6-2fb6-308b-6468" type="selectionEntry" targetId="2228-ff8e-bb2f-ed44" sortIndex="1"/>
+            <entryLink import="true" name="10mm Pistol" hidden="false" id="58a7-fc95-311a-3cd0" type="selectionEntry" targetId="a086-c584-6f9c-d7e8" sortIndex="2"/>
+            <entryLink import="true" name="Sawed-Off Shotgun" hidden="false" id="7209-a2bb-f3af-f64b" type="selectionEntry" targetId="34ce-7905-9c8a-b88d" sortIndex="3"/>
+            <entryLink import="true" name="9mm Submachine Gun" hidden="false" id="8d24-f037-7824-b384" type="selectionEntry" targetId="52d6-3f6c-df6c-7285" sortIndex="4"/>
+            <entryLink import="true" name="10mm Submachine Gun" hidden="false" id="ffe0-3176-b03d-7b24" type="selectionEntry" targetId="d553-14ec-1fc6-87d6" sortIndex="5"/>
+            <entryLink import="true" name="Handmade Rifle" hidden="false" id="0264-1e05-69d7-47f5" type="selectionEntry" targetId="448e-9c8f-52ff-37e6" sortIndex="6"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9067-ecb6-05c1-9bf8"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Pack Butcher Items" id="efa3-f4c9-aa90-93eb" hidden="false" collapsible="true" sortIndex="4">
+          <constraints>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="ebff-3954-7631-06e8"/>
+          </constraints>
+          <entryLinks>
+            <entryLink import="true" name="Chem:Alcohol" hidden="false" id="8612-c2b7-8e8c-2483" type="selectionEntry" targetId="79e6-6252-afee-2a47" sortIndex="1"/>
+            <entryLink import="true" name="Chem:Buffout" hidden="false" id="5c5a-020f-589a-a6f2" type="selectionEntry" targetId="5200-7057-eccb-d273" sortIndex="5"/>
+            <entryLink import="true" name="Chem:Psycho" hidden="false" id="e1b2-5986-5724-7f2d" type="selectionEntry" targetId="a02e-0af5-fa33-487a" sortIndex="2"/>
+            <entryLink import="true" name="Chem:Jet" hidden="false" id="2844-b178-b980-c8b0" type="selectionEntry" targetId="e916-a9fe-faa3-7d17" sortIndex="3"/>
+            <entryLink import="true" name="Chem:Stimpak" hidden="false" id="af7c-e7ec-894c-e051" type="selectionEntry" targetId="206d-55ff-d5eb-a0a9" sortIndex="4"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink import="true" name="Heavy Pack Armor" hidden="false" id="507d-4523-ffcd-30f7" type="selectionEntry" targetId="5dc2-7b50-8e81-e6d2" sortIndex="1"/>
+        <entryLink import="true" name="Pack Champion Perks" hidden="false" id="10de-3dfa-aebd-b668" type="selectionEntryGroup" targetId="2bd0-53bd-87af-2be1" sortIndex="5" collapsible="true">
+          <constraints>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="2061-4ff1-065a-1ed0"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <profiles>
+        <profile name="Pack Butcher" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="c39f-f305-41f9-4d1d">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">8</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">6</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">7</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">7</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">5</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Pack Pillager" hidden="false" id="b689-54b7-f835-1095">
+      <costs>
+        <cost name="Pts" typeId="points" value="18"/>
+      </costs>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Pack Pillager Ranged Weapons" id="d257-091f-3a63-368b" hidden="false" sortIndex="3" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Heavy Flamer" hidden="false" id="02d2-7f63-ec83-0387" type="selectionEntry" targetId="a5dd-f09a-0155-de3c" sortIndex="9"/>
+            <entryLink import="true" name="Rocket Launcher" hidden="false" id="65d5-4000-3bad-aa26" type="selectionEntry" targetId="3b3c-9d84-93d1-1a40" sortIndex="10"/>
+            <entryLink import="true" name="Handmade Rifle" hidden="false" id="eecb-cfeb-5e8f-b187" type="selectionEntry" targetId="448e-9c8f-52ff-37e6" sortIndex="8"/>
+            <entryLink import="true" name="Sawed-Off Shotgun" hidden="false" id="eff2-a57c-dc50-a986" type="selectionEntry" targetId="34ce-7905-9c8a-b88d" sortIndex="6"/>
+            <entryLink import="true" name="10mm Pistol" hidden="false" id="0482-50be-63d7-a8e1" type="selectionEntry" targetId="a086-c584-6f9c-d7e8" sortIndex="5"/>
+            <entryLink import="true" name="9mm Pistol" hidden="false" id="d4ad-9155-ed61-8471" type="selectionEntry" targetId="2228-ff8e-bb2f-ed44" sortIndex="3"/>
+            <entryLink import="true" name="357 Magnum Revolver" hidden="false" id="79ec-0909-90da-fc86" type="selectionEntry" targetId="5944-21c0-033a-e3c7" sortIndex="1"/>
+            <entryLink import="true" name="44 Magnum Revolver" hidden="false" id="44f4-898b-1fc5-7970" type="selectionEntry" targetId="21dd-eeaa-817d-9cc4" sortIndex="2"/>
+            <entryLink import="true" name="Hunting Shotgun" hidden="false" id="59f0-0fbb-1e95-49e0" type="selectionEntry" targetId="5a16-b3c1-9c99-a09a" sortIndex="7"/>
+            <entryLink import="true" name="Caravan Shotgun" hidden="false" id="5db8-13ac-8857-5a8f" type="selectionEntry" targetId="be66-eaff-1c55-47a3" sortIndex="4"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b575-368a-fc8d-7079"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Pack Pillager Melee Weapons" id="f016-81a6-b598-bcc1" hidden="false" sortIndex="2" collapsible="true">
+          <entryLinks>
+            <entryLink import="true" name="Combat Knife/Dagger" hidden="false" id="e4ab-00ae-0ee4-2af0" type="selectionEntry" targetId="0a74-aff3-6e02-ace2" sortIndex="2"/>
+            <entryLink import="true" name="Machete" hidden="false" id="5a38-53d4-f835-00e3" type="selectionEntry" targetId="3023-f14b-4935-417f" sortIndex="1">
+              <costs>
+                <cost name="Pts" typeId="points" value="3"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0db7-5d15-48a8-9394"/>
+          </constraints>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Pack Pillager Items" id="c4e7-ab68-435f-3a61" hidden="false" sortIndex="4" collapsible="true">
+          <constraints>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="d39b-4273-2b54-ee76"/>
+          </constraints>
+          <entryLinks>
+            <entryLink import="true" name="Chem:Stimpak" hidden="false" id="af4f-ae83-5e1e-651e" type="selectionEntry" targetId="206d-55ff-d5eb-a0a9" sortIndex="4"/>
+            <entryLink import="true" name="Chem:Rad-Away" hidden="false" id="3c4f-5658-ed82-4437" type="selectionEntry" targetId="bbff-32ec-3b92-1989" sortIndex="1"/>
+            <entryLink import="true" name="Molotov Cocktail" hidden="false" id="0a66-1657-3d4a-bace" type="selectionEntry" targetId="fc62-3c2c-81d0-e5f5" sortIndex="3"/>
+            <entryLink import="true" name="Frag Grenade" hidden="false" id="cf95-e11a-e185-e44a" type="selectionEntry" targetId="0585-76e8-7514-5bc9" sortIndex="2"/>
+            <entryLink import="true" name="Plasma Grenade" hidden="false" id="9abf-472b-e991-6f18" type="selectionEntry" targetId="6800-eb8d-ea50-be04" sortIndex="5"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <entryLinks>
+        <entryLink import="true" name="Heavy Pack Armor" hidden="false" id="4db6-9153-9c8b-cdcc" type="selectionEntry" targetId="5dc2-7b50-8e81-e6d2" sortIndex="1"/>
+        <entryLink import="true" name="Pack Champion Perks" hidden="false" id="16f0-1a3c-11bc-8f46" type="selectionEntryGroup" targetId="2bd0-53bd-87af-2be1" sortIndex="5">
+          <constraints>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="e82c-5b13-4f1f-6916"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <profiles>
+        <profile name="Pack Pillager" typeId="406e-4541-7629-d86c" typeName="SPECIAL" hidden="false" id="e124-2cef-1f91-63f4">
+          <characteristics>
+            <characteristic name="S" typeId="7717-d605-6202-42c6">6</characteristic>
+            <characteristic name="P" typeId="ad75-425c-3b61-a172">7</characteristic>
+            <characteristic name="E" typeId="e036-1d2a-4595-a462">7</characteristic>
+            <characteristic name="C" typeId="d654-1f09-5142-c2da">6</characteristic>
+            <characteristic name="I" typeId="6e9c-06fb-9c5f-2c79">6</characteristic>
+            <characteristic name="A" typeId="59b5-a76a-736c-953b">5</characteristic>
+            <characteristic name="L" typeId="a481-c6a5-4439-486c">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Medium Pack Armor" hidden="false" id="f5bd-16ee-d2ce-a721">
+      <constraints>
+        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ea24-3a31-d6fc-df56-min"/>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ea24-3a31-d6fc-df56-max"/>
+      </constraints>
+      <profiles>
+        <profile name="Medium Pack Armor" typeId="0245-4aca-35ee-d167" typeName="Armor" hidden="false" id="e57c-c10b-1d8a-558a">
+          <characteristics>
+            <characteristic name="Armor Resistance" typeId="fc78-9fd5-7c3b-beac">Ballistic(2), Melee(1)</characteristic>
+            <characteristic name="Armor Save" typeId="9c10-ac21-1cf0-920d">8+</characteristic>
+            <characteristic name="Armor Threshold" typeId="7c73-4716-cc08-1667">2</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="points" value="4"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Heavy Pack Armor" hidden="false" id="5dc2-7b50-8e81-e6d2" collapsible="true">
+      <profiles>
+        <profile name="Heavy Pack Armor" typeId="0245-4aca-35ee-d167" typeName="Armor" hidden="false" id="82e9-c40c-cec6-59f5">
+          <characteristics>
+            <characteristic name="Armor Resistance" typeId="fc78-9fd5-7c3b-beac">Ballistic(2), Melee(2)</characteristic>
+            <characteristic name="Armor Save" typeId="9c10-ac21-1cf0-920d">7+</characteristic>
+            <characteristic name="Armor Threshold" typeId="7c73-4716-cc08-1667">2</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <constraints>
+        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f316-474f-ba65-fcc5-min"/>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f316-474f-ba65-fcc5-max"/>
+      </constraints>
+      <costs>
+        <cost name="Pts" typeId="points" value="6"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Light Pack Armor" hidden="false" id="09c8-d5e0-e7b4-9c2a">
+      <constraints>
+        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2247-b24b-d8cf-8f54-min"/>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2247-b24b-d8cf-8f54-max"/>
+      </constraints>
+      <profiles>
+        <profile name="Light Pack Armor" typeId="0245-4aca-35ee-d167" typeName="Armor" hidden="false" id="be02-af07-d93f-1a8a">
+          <characteristics>
+            <characteristic name="Armor Resistance" typeId="fc78-9fd5-7c3b-beac">Ballistic(1), Melee(2)</characteristic>
+            <characteristic name="Armor Save" typeId="9c10-ac21-1cf0-920d">8+</characteristic>
+            <characteristic name="Armor Threshold" typeId="7c73-4716-cc08-1667">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="points" value="3"/>
+      </costs>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <entryLinks>
+    <entryLink import="true" name="Pack Scavver" hidden="false" id="0e51-997b-255b-f8cd" type="selectionEntry" targetId="b492-b75a-71e7-ae18">
+      <categoryLinks>
+        <categoryLink targetId="9563-6ca6-6881-0440" id="a911-8caf-670c-652e" primary="true" name="Grunt"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Pack Alpha" hidden="false" id="6666-08d8-b925-9d00" type="selectionEntry" targetId="3914-25db-81c9-0c75">
+      <categoryLinks>
+        <categoryLink targetId="default-category" id="848d-5aae-17f2-7f23" primary="true" name="Leader"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Pack Butcher" hidden="false" id="5238-e4cb-ec34-80ee" type="selectionEntry" targetId="966a-130f-79a8-d3ed">
+      <categoryLinks>
+        <categoryLink targetId="766c-af84-bc3c-2a4f" id="b570-cb96-9563-2af2" primary="true" name="Champion"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Pack Psycho" hidden="false" id="9f2a-9429-de10-baee" type="selectionEntry" targetId="87b7-8a6f-37f1-bc5c">
+      <categoryLinks>
+        <categoryLink targetId="9563-6ca6-6881-0440" id="a627-6aea-ca2a-ebc7" primary="true" name="Grunt"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Pack Veteran" hidden="false" id="4824-1398-7477-72ae" type="selectionEntry" targetId="12a1-67d6-2dd8-f3d7">
+      <categoryLinks>
+        <categoryLink targetId="1f54-38c2-c881-c9a3" id="8642-cc0e-1e48-746a" primary="true" name="Veteran"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Pack Ambusher" hidden="false" id="21cc-693e-7356-769b" type="selectionEntry" targetId="31d4-409c-8d64-1371">
+      <categoryLinks>
+        <categoryLink targetId="9563-6ca6-6881-0440" id="d795-b4ad-ac61-93dd" primary="true" name="Grunt"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Pack Tormentor" hidden="false" id="75bd-6a2f-08d8-26ef" type="selectionEntry" targetId="ecee-a20b-173c-3ca5">
+      <categoryLinks>
+        <categoryLink targetId="1f54-38c2-c881-c9a3" id="8ef8-5d2a-521d-10fb" primary="true" name="Veteran"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Pack Pillager" hidden="false" id="5995-0074-d065-2a64" type="selectionEntry" targetId="b689-54b7-f835-1095">
+      <categoryLinks>
+        <categoryLink targetId="766c-af84-bc3c-2a4f" id="460b-59f5-dc1e-ae51" primary="true" name="Champion"/>
+      </categoryLinks>
+    </entryLink>
+  </entryLinks>
+  <sharedSelectionEntryGroups>
+    <selectionEntryGroup name="Pack Champion Perks" id="2bd0-53bd-87af-2be1" hidden="false" collapsible="true">
+      <entryLinks>
+        <entryLink import="true" name="Slayer" hidden="false" id="e94a-4c3e-06ed-91ec" type="selectionEntry" targetId="0d19-ceeb-4ae1-906f" sortIndex="19"/>
+        <entryLink import="true" name="Animal Friend" hidden="false" id="1cfa-a543-b1a2-faae" type="selectionEntry" targetId="9f4c-51f2-3dea-72d8" sortIndex="4">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="55b7-5e82-d928-d4b3"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Concentrated Fire" hidden="false" id="ad0a-2a8a-db2f-dc8a" type="selectionEntry" targetId="cf40-72df-2712-8cdd" sortIndex="6">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d99b-82ed-f18c-c293"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Shotgun Surgeon" hidden="false" id="c25c-ac2a-ec26-9488" type="selectionEntry" targetId="5aa0-8691-849d-677f" sortIndex="12">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a6b2-f094-4dfc-c96c"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Demolition Expert" hidden="false" id="1b54-b68a-b1ea-693c" type="selectionEntry" targetId="981f-7ba8-607a-155e" sortIndex="2">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e705-9a64-bf0e-2903"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Intense Training" hidden="false" id="a073-2f3c-299f-2a2a" type="selectionEntry" targetId="ca48-ada7-8bb2-9d44" sortIndex="11">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ac7f-c1a1-b476-d4a0"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Run&apos;N&apos;Gun" hidden="false" id="a217-0f26-6eba-9857" type="selectionEntry" targetId="62a1-affc-556c-6c0b" sortIndex="8">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ca67-5b0c-3d58-9e23"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Ferocious Loyalty" hidden="false" id="470e-a48c-a9b6-df95" type="selectionEntry" targetId="1bf9-b0af-d540-a337" sortIndex="13">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="48b8-b614-68e6-6003"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Unstoppable Force" hidden="false" id="37d3-8103-4492-3efa" type="selectionEntry" targetId="0473-f524-ac00-8fa3" sortIndex="15">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5e57-045b-ff35-9ae0"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Chem Resistant" hidden="false" id="5b2c-5d82-7e96-48fd" type="selectionEntry" targetId="f36f-d6d3-039f-bc91" sortIndex="10"/>
+        <entryLink import="true" name="Chemist" hidden="false" id="1ece-021c-3325-e0f3" type="selectionEntry" targetId="1b2c-0214-8c42-d797" sortIndex="5"/>
+        <entryLink import="true" name="Fast Metabolism" hidden="false" id="a437-62f4-9bdf-7b3a" type="selectionEntry" targetId="fa1a-bd74-df33-2047" sortIndex="16"/>
+        <entryLink import="true" name="Gunslinger" hidden="false" id="1a80-730e-1f33-c08f" type="selectionEntry" targetId="bc90-68f6-1dd5-2a86" sortIndex="3"/>
+        <entryLink import="true" name="Heave, Ho!" hidden="false" id="b3a3-05b6-79bd-b2f7" type="selectionEntry" targetId="b0e9-8f2c-1d3b-9ba2" sortIndex="1"/>
+        <entryLink import="true" name="Paralyzing Palm" hidden="false" id="3e1b-7d61-12e2-2806" type="selectionEntry" targetId="d6d5-82b7-1882-2376" sortIndex="14"/>
+        <entryLink import="true" name="Piercing Strike" hidden="false" id="1eaa-1b6d-3116-bffd" type="selectionEntry" targetId="a3fe-2cf0-5c84-7849" sortIndex="17"/>
+        <entryLink import="true" name="Pyromaniac" hidden="false" id="8b57-4e82-b1f3-1f1b" type="selectionEntry" targetId="304f-6531-be2b-af3c" sortIndex="7"/>
+        <entryLink import="true" name="Splash Damage" hidden="false" id="b25c-cbeb-40d4-57de" type="selectionEntry" targetId="7525-e6e4-d3ae-549b" sortIndex="9"/>
+        <entryLink import="true" name="Toughness" hidden="false" id="e7ea-0a13-101a-e5a2" type="selectionEntry" targetId="fdd0-e3ff-eb0a-5e65" sortIndex="18"/>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Pack Grunt Perks" id="9a4f-66d8-7154-1467" hidden="false" collapsible="true">
+      <entryLinks>
+        <entryLink import="true" name="Alertness" hidden="false" id="ef44-0a20-6c70-701a" type="selectionEntry" targetId="5129-0c17-1a5d-f9db" sortIndex="3"/>
+        <entryLink import="true" name="Gunslinger" hidden="false" id="91c5-b030-9cf6-af7b" type="selectionEntry" targetId="bc90-68f6-1dd5-2a86" sortIndex="1"/>
+        <entryLink import="true" name="Concentrated Fire" hidden="false" id="aaa2-0033-1f6d-474b" type="selectionEntry" targetId="cf40-72df-2712-8cdd" sortIndex="2">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f2f2-c86d-b0aa-a8ac"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Shotgun Surgeon" hidden="false" id="5b70-aefb-7f38-a9aa" type="selectionEntry" targetId="5aa0-8691-849d-677f" sortIndex="5">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7069-d83d-7a2b-d004"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Run&apos;N&apos;Gun" hidden="false" id="ce8c-05c6-99b0-8728" type="selectionEntry" targetId="62a1-affc-556c-6c0b" sortIndex="4">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="46c8-4f09-2dd3-de5c"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Fast Metabolism" hidden="false" id="5293-d8d1-83c6-8d24" type="selectionEntry" targetId="fa1a-bd74-df33-2047" sortIndex="7"/>
+        <entryLink import="true" name="Unstoppable Force" hidden="false" id="53ff-4d70-d257-c093" type="selectionEntry" targetId="0473-f524-ac00-8fa3" sortIndex="6">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9eba-2963-5ca1-4fb0"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Pack Veteran Perks" id="6ba5-2f7c-7ce9-40aa" hidden="false" collapsible="true">
+      <entryLinks>
+        <entryLink import="true" name="Heave, Ho!" hidden="false" id="b680-c444-eefb-7687" type="selectionEntry" targetId="b0e9-8f2c-1d3b-9ba2" sortIndex="1"/>
+        <entryLink import="true" name="Animal Friend" hidden="false" id="5e0f-f538-d499-b900" type="selectionEntry" targetId="9f4c-51f2-3dea-72d8" sortIndex="3">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e077-d5fa-04bc-9ba8"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Gunslinger" hidden="false" id="1ecb-c899-923d-0abf" type="selectionEntry" targetId="bc90-68f6-1dd5-2a86" sortIndex="2"/>
+        <entryLink import="true" name="Pyromaniac" hidden="false" id="ff7c-bf18-d7b0-d53d" type="selectionEntry" targetId="304f-6531-be2b-af3c" sortIndex="6"/>
+        <entryLink import="true" name="Splash Damage" hidden="false" id="1c60-d515-69ad-aa4f" type="selectionEntry" targetId="7525-e6e4-d3ae-549b" sortIndex="9"/>
+        <entryLink import="true" name="Concentrated Fire" hidden="false" id="a95a-28e7-8796-fba9" type="selectionEntry" targetId="cf40-72df-2712-8cdd" sortIndex="5">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e2bb-6bd6-01bd-a31b"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Paralyzing Palm" hidden="false" id="9578-c03a-de8b-0fa5" type="selectionEntry" targetId="d6d5-82b7-1882-2376" sortIndex="12"/>
+        <entryLink import="true" name="Shotgun Surgeon" hidden="false" id="45f7-c848-3ffb-90e0" type="selectionEntry" targetId="5aa0-8691-849d-677f" sortIndex="11">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e69c-e4a5-4465-040d"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Chem Resistant" hidden="false" id="cbaa-80eb-7e30-9014" type="selectionEntry" targetId="f36f-d6d3-039f-bc91" sortIndex="10"/>
+        <entryLink import="true" name="Run&apos;N&apos;Gun" hidden="false" id="e983-4ee9-f329-5b70" type="selectionEntry" targetId="62a1-affc-556c-6c0b" sortIndex="8">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3e7a-dae4-04a1-4898"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Fast Metabolism" hidden="false" id="b827-e4f1-43f4-9150" type="selectionEntry" targetId="fa1a-bd74-df33-2047" sortIndex="14"/>
+        <entryLink import="true" name="Unstoppable Force" hidden="false" id="782d-8595-d3ed-0fa1" type="selectionEntry" targetId="0473-f524-ac00-8fa3" sortIndex="13">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3cb0-7063-5977-0f16"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Chemist" hidden="false" id="bdf3-3c04-8cda-44a0" type="selectionEntry" targetId="1b2c-0214-8c42-d797" sortIndex="4"/>
+        <entryLink import="true" name="Alertness" hidden="false" id="1fd7-408c-3dd3-f3a1" type="selectionEntry" targetId="5129-0c17-1a5d-f9db" sortIndex="7"/>
+      </entryLinks>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Pack Leader Perks" id="5fdb-7401-16b9-fae9" hidden="false" collapsible="true">
+      <entryLinks>
+        <entryLink import="true" name="Heave, Ho!" hidden="false" id="521c-3dc7-b0f3-6858" type="selectionEntry" targetId="b0e9-8f2c-1d3b-9ba2" sortIndex="1"/>
+        <entryLink import="true" name="Action Boy" hidden="false" id="8a71-9e9c-78f9-3474" type="selectionEntry" targetId="7bf0-33ba-8cde-399b" sortIndex="19"/>
+        <entryLink import="true" name="Animal Friend" hidden="false" id="7f36-baf1-e589-eda1" type="selectionEntry" targetId="9f4c-51f2-3dea-72d8" sortIndex="5">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d6bc-85c2-d821-c3f5"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Gunslinger" hidden="false" id="3f13-eaa5-256a-4176" type="selectionEntry" targetId="bc90-68f6-1dd5-2a86" sortIndex="4"/>
+        <entryLink import="true" name="Nerves of Steel" hidden="false" id="7b75-e533-642b-40b4" type="selectionEntry" targetId="2fde-11fe-67a9-66a0" sortIndex="14">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9afd-1de2-4727-3583"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Pyromaniac" hidden="false" id="de16-6d3c-0c2c-c3b9" type="selectionEntry" targetId="304f-6531-be2b-af3c" sortIndex="8"/>
+        <entryLink import="true" name="Splash Damage" hidden="false" id="0014-08a3-a087-9993" type="selectionEntry" targetId="7525-e6e4-d3ae-549b" sortIndex="11"/>
+        <entryLink import="true" name="Concentrated Fire" hidden="false" id="771e-5dc5-e39f-ff99" type="selectionEntry" targetId="cf40-72df-2712-8cdd" sortIndex="7">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0126-e73a-dba7-cd08"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Paralyzing Palm" hidden="false" id="e40d-bba1-669b-6ae5" type="selectionEntry" targetId="d6d5-82b7-1882-2376" sortIndex="16"/>
+        <entryLink import="true" name="Shotgun Surgeon" hidden="false" id="36a5-d1ca-a5e9-30f5" type="selectionEntry" targetId="5aa0-8691-849d-677f" sortIndex="15">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="70f0-c0ac-0a8b-4dea"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Chem Resistant" hidden="false" id="f8d3-a3e0-248c-87d4" type="selectionEntry" targetId="f36f-d6d3-039f-bc91" sortIndex="12"/>
+        <entryLink import="true" name="Living Anatomy" hidden="false" id="3b3f-63ba-f888-85ee" type="selectionEntry" targetId="8cfd-a585-7512-b062" sortIndex="9">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fc28-c5cf-c972-745b"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Demolition Expert" hidden="false" id="ec7c-da71-ba76-1dc5" type="selectionEntry" targetId="981f-7ba8-607a-155e" sortIndex="3">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="df23-361e-f7a7-00a3"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Intense Training" hidden="false" id="6f6b-bf1d-97b9-e7fc" type="selectionEntry" targetId="ca48-ada7-8bb2-9d44" sortIndex="13">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bddc-82de-56ba-511a"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Run&apos;N&apos;Gun" hidden="false" id="cbf5-d976-2692-5539" type="selectionEntry" targetId="62a1-affc-556c-6c0b" sortIndex="10">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1623-1d6a-6539-afa5"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Fast Metabolism" hidden="false" id="7e0d-b678-0e5e-4094" type="selectionEntry" targetId="fa1a-bd74-df33-2047" sortIndex="18"/>
+        <entryLink import="true" name="Slayer" hidden="false" id="2511-d4cd-410c-1cbb" type="selectionEntry" targetId="0d19-ceeb-4ae1-906f" sortIndex="22"/>
+        <entryLink import="true" name="Unstoppable Force" hidden="false" id="9b49-7aee-5024-8571" type="selectionEntry" targetId="0473-f524-ac00-8fa3" sortIndex="17">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="070a-6c62-e1ef-cbdf"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Adamantium Skeleton" hidden="false" id="ed77-63d2-4c94-b414" type="selectionEntry" targetId="74e8-89ff-ffa5-a354" sortIndex="2">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5e23-33fa-f4d4-8955"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Chemist" hidden="false" id="468a-89d1-767d-ea14" type="selectionEntry" targetId="1b2c-0214-8c42-d797" sortIndex="6"/>
+        <entryLink import="true" name="Piercing Strike" hidden="false" id="a6c8-4e89-3153-2200" type="selectionEntry" targetId="a3fe-2cf0-5c84-7849" sortIndex="20"/>
+        <entryLink import="true" name="Toughness" hidden="false" id="d60c-8106-bfd5-1ecc" type="selectionEntry" targetId="fdd0-e3ff-eb0a-5e65" sortIndex="21"/>
+        <entryLink import="true" name="Grim Reaper&apos;s Sprint" hidden="false" id="2af8-f810-eb5c-433d" type="selectionEntry" targetId="0d96-b58f-159c-6e06" sortIndex="23"/>
+      </entryLinks>
+    </selectionEntryGroup>
+  </sharedSelectionEntryGroups>
+</catalogue>
